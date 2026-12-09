@@ -16,29 +16,29 @@
   "tiles": {
     "ais_visible_cargo": 0,
     "advisories_7d": 25,
-    "incidents_30d": 14,
+    "incidents_30d": 13,
     "brent": {
-      "price": 90.6,
-      "change_pct": -0.17
+      "price": 88.48,
+      "change_pct": 0.16
     },
     "feeds_alive": "3/4"
   },
-  "closure_talk_90d": 6,
+  "closure_talk_90d": 7,
   "days_since_change": 0,
   "days_logged": 149,
   "statements": {
     "iran": {
       "kind": "statement",
-      "source": "報道",
-      "title": "Iran Claims 7 Tankers Hit Strait Of Hormuz Mines, US Denies - https://houseofsaud.com/",
-      "title_ja": "Iran Claims 7 Tankers Hit Strait Of Hormuz Mines, US Denies - https://houseofsaud.com/",
+      "source": "Mehr",
+      "title": "Missile production rate increases after war: IRGC spox",
+      "title_ja": "Missile production rate increases after war: IRGC spox",
       "summarized": false,
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5DUTd3UUc4Mk9QVWl6bHpreFNrVkNveTg5TkFZYUdETGJVa2MzNWd6Z0dYWmQtcFdDSjhBalcxdFZDVFBpQ1hJN1lQWkhsb3Q3ODd1YTJwMjdaVGcyMEJoeUh3QldOZFRUamZva1I5TGdMSDk1R09vSmhn?oc=5",
-      "published": "2026-12-08T23:45:38+00:00",
+      "url": "https://en.mehrnews.com/news/250014/Hormuz-to-remain-under-Iranian-control-forever-IRGC-spox",
+      "published": "2026-12-09T12:21:28+00:00",
       "is_incident": true,
       "is_closure": false,
       "side": "iran",
-      "primary": false,
+      "primary": true,
       "sev": "A",
       "sev_why": "船舶への実害。通航への影響が生じ得る。"
     },
@@ -59,6 +59,36 @@
     }
   },
   "feed": [
+    {
+      "kind": "statement",
+      "source": "Mehr",
+      "title": "Missile production rate increases after war: IRGC spox",
+      "title_ja": "Missile production rate increases after war: IRGC spox",
+      "summarized": false,
+      "url": "https://en.mehrnews.com/news/250014/Hormuz-to-remain-under-Iranian-control-forever-IRGC-spox",
+      "published": "2026-12-09T12:21:28+00:00",
+      "is_incident": true,
+      "is_closure": false,
+      "side": "iran",
+      "primary": true,
+      "sev": "A",
+      "sev_why": "船舶への実害。通航への影響が生じ得る。"
+    },
+    {
+      "kind": "statement",
+      "source": "IRNA",
+      "title": "Another violating tanker catches fire in Strait of Hormuz: Iranian Army",
+      "title_ja": "Another violating tanker catches fire in Strait of Hormuz: Iranian Army",
+      "summarized": false,
+      "url": "https://en.irna.ir/news/86345161/Another-violating-tanker-catches-fire-in-Strait-of-Hormuz-Iranian",
+      "published": "2026-12-09T07:14:04+00:00",
+      "is_incident": true,
+      "is_closure": false,
+      "side": "iran",
+      "primary": true,
+      "sev": "A",
+      "sev_why": "船舶への実害。通航への影響が生じ得る。"
+    },
     {
       "kind": "statement",
       "source": "報道",
@@ -95,8 +125,8 @@
       "title": "Iran announced: A US F-16 was shot down in Hormuz. - Haberler.com",
       "title_ja": "Iran announced: A US F-16 was shot down in Hormuz. - Haberler.com",
       "summarized": false,
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPU1Q1S0Jsd2QzNXlSLXBoZjN1WVBRc1ktWWE3WElRYVF4T010cW5KLWtJWVhNaDJ2dW0tX1JEYlVVSm5JVDhoQUk0MEZGaU51bzktYk53OFgtckhVZUpoOVc4YU1IY0daWjVYbUVBaU9SZUhncnlEanE4U2xuS1F0Q1B4N196Ulk?oc=5",
-      "published": "2026-12-08T18:40:31+00:00",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNdmoyWVRjeXZHanhTbklWb0U4d0FWMktaU0dFNFVNQ1c5NGc5d1o5VzNldlRDZVhLZHVmaDg4RlpJcElzRzZyazFBUnhzZ1JsWHczcUZ5anoxWk5XNTl4d3E0ZFdzUHNtQlpGWE15TkNucFM3RGIyX0JmeUlIdm1iQ2NKRldaVXJo?oc=5",
+      "published": "2026-12-08T18:39:34+00:00",
       "is_incident": false,
       "is_closure": false,
       "side": "iran",
@@ -167,17 +197,17 @@
     {
       "kind": "statement",
       "source": "報道",
-      "title": "Is the US-Iran war over? Iran is retaliating in Hormuz, expert says - The Jerusalem Post",
-      "title_ja": "Is the US-Iran war over? Iran is retaliating in Hormuz, expert says - The Jerusalem Post",
+      "title": "US-Iran war not over, experts say, as Hormuz attacks continue - The Jerusalem Post",
+      "title_ja": "US-Iran war not over, experts say, as Hormuz attacks continue - The Jerusalem Post",
       "summarized": false,
       "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBqM3NBNjVrM19ZeG5JNWFZX09aUlF1dGpjc1Y1OE1mWThWYUlYUXJPS3EyZnJFdXp5UVk5NHVMd3J3Y2tiY0FfWVM3QUJsdEVUelE3VmtvVE5hVW1kOWxUTXc1TVRFQUw5blE?oc=5",
       "published": "2026-12-08T15:42:22+00:00",
-      "is_incident": false,
+      "is_incident": true,
       "is_closure": false,
       "side": "iran",
       "primary": false,
-      "sev": "C",
-      "sev_why": "参考情報。"
+      "sev": "A",
+      "sev_why": "船舶への実害。通航への影響が生じ得る。"
     },
     {
       "kind": "statement",
@@ -212,8 +242,8 @@
     {
       "kind": "statement",
       "source": "報道",
-      "title": "Oil tanker catches fire after hitting mine east of Hormuz, Iran says - Yeni Safak English",
-      "title_ja": "Oil tanker catches fire after hitting mine east of Hormuz, Iran says - Yeni Safak English",
+      "title": "Oil tanker catches fire after hitting mine east of Hormuz, Iran says | Middle East News - Yeni Safak English",
+      "title_ja": "Oil tanker catches fire after hitting mine east of Hormuz, Iran says | Middle East News - Yeni Safak English",
       "summarized": false,
       "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOU0RXSmI2ZVdLOUIxdTJOS2lscndTeW1aa0tSZjVGSXJpUW5tZXhlalduYXoyZmM5Q2JBWFN0ZDVfUGI0QXlDdkJJWXRrN3FnQThtQTl5VzdCbzZWT3B6RkVIeDJDZ3FBb3p0WmJRb3BYcmI3dzJwZGNvMzlSQkpZcUYxLWVacnpvLUpVLXhYempHd3MxeUFHdGNkS2RJaEhxcTFBS3FrcWlIZw?oc=5",
       "published": "2026-12-08T09:51:24+00:00",
@@ -221,21 +251,6 @@
       "is_closure": false,
       "side": "iran",
       "primary": false,
-      "sev": "A",
-      "sev_why": "船舶への実害。通航への影響が生じ得る。"
-    },
-    {
-      "kind": "statement",
-      "source": "IRNA",
-      "title": "Violating tanker catches fire in Strait of Hormuz: Iranian Army",
-      "title_ja": "Violating tanker catches fire in Strait of Hormuz: Iranian Army",
-      "summarized": false,
-      "url": "https://en.irna.ir/news/86344364/Violating-tanker-catches-fire-in-Strait-of-Hormuz-Iranian-Army",
-      "published": "2026-12-08T09:30:01+00:00",
-      "is_incident": true,
-      "is_closure": false,
-      "side": "iran",
-      "primary": true,
       "sev": "A",
       "sev_why": "船舶への実害。通航への影響が生じ得る。"
     },
@@ -384,6 +399,19 @@
       "sev_why": "船舶への実害。通航への影響が生じ得る。"
     },
     {
+      "kind": "advisory",
+      "source": "報道",
+      "title": "Why oil prices have plunged 20% while the Strait of Hormuz is still blocked - Business Insider",
+      "title_ja": "Why oil prices have plunged 20% while the Strait of Hormuz is still blocked - Business Insider",
+      "summarized": false,
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOX3JmTHM2TFlmS0sybGY1aXZhNGpnR0dNXzFmUl9XX3VDZVNFVnRRUmdwZ3lSU0haV1QtTE5qUlZrSjcwcFV2SDczaktuTnBfRHQ5ZTVMTl9PWGxMejEyTFgyYi1WaEZaTDFlaC1TZGU1djNJanJWSVlzLUdabmc1Qzc5MWVzQTVVMHI1NmUtUUdPQ2R5SGc?oc=5",
+      "published": "2026-12-07T18:04:00+00:00",
+      "is_incident": false,
+      "is_closure": true,
+      "sev": "S",
+      "sev_why": "閉鎖に言及した警報・報道。最優先。"
+    },
+    {
       "kind": "statement",
       "source": "報道",
       "title": "IRGC Navy Reports Explosions and Fires on Three Tankers in Strait of Hormuz - WANA News Agency",
@@ -400,21 +428,6 @@
     },
     {
       "kind": "statement",
-      "source": "Mehr",
-      "title": "Oil tanker catches fire east of Hormuz Strait: Iran Navy",
-      "title_ja": "Oil tanker catches fire east of Hormuz Strait: Iran Navy",
-      "summarized": false,
-      "url": "https://en.mehrnews.com/news/249977/Oil-tanker-catches-fire-east-of-Hormuz-Strait-Iran-Navy",
-      "published": "2026-12-07T16:17:02+00:00",
-      "is_incident": true,
-      "is_closure": false,
-      "side": "iran",
-      "primary": true,
-      "sev": "A",
-      "sev_why": "船舶への実害。通航への影響が生じ得る。"
-    },
-    {
-      "kind": "statement",
       "source": "報道",
       "title": "Eisenkot announces formation of new Israeli government; Storms damage 103,000+ Gaza tents; U.S. admits shooting down F16 near Hormuz - Drop Site News",
       "title_ja": "Eisenkot announces formation of new Israeli government; Storms damage 103,000+ Gaza tents; U.S. admits shooting down F16 near Hormuz - Drop Site News",
@@ -424,21 +437,6 @@
       "is_incident": true,
       "is_closure": false,
       "side": "usa",
-      "primary": false,
-      "sev": "A",
-      "sev_why": "船舶への実害。通航への影響が生じ得る。"
-    },
-    {
-      "kind": "statement",
-      "source": "報道",
-      "title": "Iran’s Revolutionary Guard says 3 oil tankers struck naval mines and caught fire in Strait of Hormuz - Anadolu Ajansı",
-      "title_ja": "Iran’s Revolutionary Guard says 3 oil tankers struck naval mines and caught fire in Strait of Hormuz - Anadolu Ajansı",
-      "summarized": false,
-      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxORk9STHJBYlpaRTJhT083MldCWUx4TkE0OHFWYlRQeE5US2JTdDloTDhEeHhCUV9LT1BXVnZvUTRISWNSc0p1ZG9YM0dBc3JfYndzcG11S29TRXdfR0dXd0pPN0wwdmtxdlVJVWN5Z0NpOTdrdUFyU3dfeDN2Znp6NGVKbXJoUE5TaTYxVVEzaU0xcURpU09PbVpndHhLaXFWakFRc0F0dm5vNHRGaXpYdVY5UnFOa2hqYVNCTUZWWGdsSFNfLXNJbjNaUkx5b0E?oc=5",
-      "published": "2026-12-07T15:46:14+00:00",
-      "is_incident": true,
-      "is_closure": false,
-      "side": "iran",
       "primary": false,
       "sev": "A",
       "sev_why": "船舶への実害。通航への影響が生じ得る。"
@@ -551,14 +549,14 @@
     {
       "kind": "statement",
       "source": "報道",
-      "title": "Iranian army says it downed US drone near Strait of Hormuz - The Express Tribune",
-      "title_ja": "Iranian army says it downed US drone near Strait of Hormuz - The Express Tribune",
+      "title": "US confirms F-16 downed near Strait of Hormuz by another US jet; Pentagon to erase term \"friendly fire\" - i24NEWS",
+      "title_ja": "US confirms F-16 downed near Strait of Hormuz by another US jet; Pentagon to erase term \"friendly fire\" - i24NEWS",
       "summarized": false,
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQVTIyZll3cFRLMDEzRUp2d3RudUgta3pMallVWDJYMW1xamxNUVUxU2U5b1pRdFJkcjRKd2t0djNfeThTb3lDSjNMd24yNGNxaU5ZQmJUQXNVWVdIU2o0TXptWGhmR2djNXdqUm5wWEtvRmdwMlV5V2VaeXJqdkZPRlpTTWlINFNuLV8zcW9pRkFaWUtlQ05iTzQ3TQ?oc=5",
-      "published": "2026-12-07T05:05:52+00:00",
+      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNUlR2RGNNeTQzQzhVZl8tNHJ2UUZSRDdTMUtUNUwxNkJzWmxXQmdPWXNNOHdWWlZ6bFVnQU1nRWh6WnpXeHhDQl9nbE9sSmx3WllTMjY3WFM5MWQxMERwbzY2Z09wXzJaTi0wbldnQ0QzcElzUXUxTGI2WGpqTXhwUDk1RERMWGw0U2FWeDRqaUt5ZGpjWHRTTFFXVzB6SFgzR1BUN3JzMmsyWkQ1MWhFTWE1YTVMNXpVdWZmT1RmRjZjX3gyVGV5WXlaNWRCY2FEOHAtdVV2Q0ZCSTJod1lHck5sSThDeWRrbjJVLU1OSVY?oc=5",
+      "published": "2026-12-07T06:17:00+00:00",
       "is_incident": true,
       "is_closure": false,
-      "side": "iran",
+      "side": "usa",
       "primary": false,
       "sev": "A",
       "sev_why": "船舶への実害。通航への影響が生じ得る。"
@@ -609,6 +607,34 @@
     {
       "kind": "statement",
       "source": "報道",
+      "title": "Centcom confirms F-16 downed by friendly fire near Strait of Hormuz - The Hill",
+      "title_ja": "Centcom confirms F-16 downed by friendly fire near Strait of Hormuz - The Hill",
+      "summarized": false,
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPRElPQkRhZTFOVnZScUVPMkNwZzFrMTVYZlN0Qlk2WXNuNmJHOEJrQUM0UUdzWTNaNkpJYnNsSFIyV0Fqdlg1dThtSzNfX2tCcnR1RzVTSzhQMy1HNVhjR09DMDlPUGpFOXVQNDlqZjhwbVljTjR2eEZSdnI3ZmZhUTA4MUJTQms20gGOAUFVX3lxTE5ubU9HejIzNjNZSElseHg0bWdYYlBBUjE3anljelRYNW15U2s0NHlFNXpoU3Uyek9xTGpDSWRqbDVkUUlKR2hfQXZGSzRmZkM3NlRkQW5BODRpMDBhZEtnVVRCTzZ4QXoxTC1Xb2pqQ05xTGM2OFFHLVY5em5lY09CTGZmcC1ULVo1bFpxLWc?oc=5",
+      "published": "2026-12-06T23:00:00+00:00",
+      "is_incident": true,
+      "is_closure": false,
+      "side": "usa",
+      "primary": false,
+      "sev": "A",
+      "sev_why": "船舶への実害。通航への影響が生じ得る。"
+    },
+    {
+      "kind": "advisory",
+      "source": "報道",
+      "title": "‘Incorrect Targeting’ by Another U.S. Aircraft Downed F-16 in Strait of Hormuz - The New York Times",
+      "title_ja": "‘Incorrect Targeting’ by Another U.S. Aircraft Downed F-16 in Strait of Hormuz - The New York Times",
+      "summarized": false,
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB0bTRxaEJBZmplMFAxZGVLdW4wclF1WUpJSkxtVzdhajBXbkoyMkh3eFVoZE1FQVdmZG5VNzU4bXg2WFVkRElXVTRRWDdLYS1Na3lTVU4yZTRFWmV5SUFFa0NDN3g2ajV0NEtfdA?oc=5",
+      "published": "2026-12-06T21:51:50+00:00",
+      "is_incident": false,
+      "is_closure": false,
+      "sev": "B",
+      "sev_why": "警報・報道。"
+    },
+    {
+      "kind": "statement",
+      "source": "報道",
       "title": "‘Incorrect Targeting’ by Another U.S. Aircraft Downed F-16 in Strait of Hormuz - The New York Times",
       "title_ja": "‘Incorrect Targeting’ by Another U.S. Aircraft Downed F-16 in Strait of Hormuz - The New York Times",
       "summarized": false,
@@ -620,36 +646,8 @@
       "primary": false,
       "sev": "C",
       "sev_why": "参考情報。"
-    },
-    {
-      "kind": "advisory",
-      "source": "報道",
-      "title": "F-16 crashed near Strait of Hormuz after 'incorrect targeting' by another U.S. aircraft, military says - PBS",
-      "title_ja": "F-16 crashed near Strait of Hormuz after 'incorrect targeting' by another U.S. aircraft, military says - PBS",
-      "summarized": false,
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNRGJ0c0lBQ3FBX1ByQkVQRVFhOUktMi1EYmhuMkd6QXhaTnBZNXU5M2k4NWhsY2lEUk5jLWc2LXdGQmdmdFpMaEtuT2J5TVBXMmhzVXRDY3RYS3c5ZXhxMlNRdnNqN1cyeUJ2Zy1MS3NIeUNBeW1zQ0hmMkpubHFnNEYyc0VQWjRZR2Q5WVk3dEJJeG03NzJsTFo5VzhnblUtaGxmU0Z1bGU4TDBPU29ydnFYNjdrYVlzNmZ2dkk1VXJkd25LZDBwc05zMFRFUdIB0wFBVV95cUxPVVlBX2FJM1FtMUxkUmJaVFRzRG15dWlwTmh5YlNLMXdSanV1TkFwWTc4emdic0FvOFBTZ25wNjRNbVlBSUdPYnZrbFVjQWVYeHVMeUhfaXQ0T0hUM1E1UUN2X3FzQnI2VWN5SzQ0MnVvaDQtT1g0T0ZJcHZUMjRnbnpCamFTWDhjekx2UTFKM1ktclhtX013SjlraEZsU3p2a1RWc1hzRkI3TG9RZTNrbnBUM1VpSGFzOHRXdGNvRmZsTmZXY2hmSnlqNHkweWE1NkxR?oc=5",
-      "published": "2026-12-06T21:49:24+00:00",
-      "is_incident": false,
-      "is_closure": false,
-      "sev": "B",
-      "sev_why": "警報・報道。"
-    },
-    {
-      "kind": "statement",
-      "source": "報道",
-      "title": "President Trump reacts to downed F16 over the Strait of Hormuz - KYMA",
-      "title_ja": "President Trump reacts to downed F16 over the Strait of Hormuz - KYMA",
-      "summarized": false,
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQZjJGaXdPWThvV0dRbXQxbDlTTWZNMVhhcmVyTmVTRVVJeHBUenVpeE9RVTZiS3RaU0VHZ05ySjZhRWVFTFJQZzB6XzhuM1ZvTnh0eVFtRUw5dVZobWtldzh0bFlkY3YtZWtJZnNDaVo1ci1XdWJCX2VGTm83d1J4MURDWEN6Y2lNcXQxSW1oOFNtaUVlYk51VEs2bm5ZTlN2R3JKSUFBOWZxb1gxTTNTR3o2UmcxU1U4QWRUczh6aHRNbTBLaUE?oc=5",
-      "published": "2026-12-06T21:44:51+00:00",
-      "is_incident": false,
-      "is_closure": false,
-      "side": "usa",
-      "primary": false,
-      "sev": "C",
-      "sev_why": "参考情報。"
     }
   ],
-  "updated": "2026-12-09T01:24:51+00:00",
+  "updated": "2026-12-09T13:26:03+00:00",
   "rules_url": "https://github.com/satamainuser/hormuz/blob/main/collect.py"
 }
