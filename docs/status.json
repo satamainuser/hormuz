@@ -18,47 +18,77 @@
     "advisories_7d": 25,
     "incidents_30d": 15,
     "brent": {
-      "price": 87.75,
-      "change_pct": -0.01
+      "price": 89.94,
+      "change_pct": 0.27
     },
     "feeds_alive": "3/4"
   },
-  "closure_talk_90d": 4,
+  "closure_talk_90d": 5,
   "days_since_change": 0,
   "days_logged": 150,
   "statements": {
     "iran": {
       "kind": "statement",
-      "source": "Mehr",
-      "title": "Two tankers explode during crude oil transfer east of Hormuz",
-      "title_ja": "Two tankers explode during crude oil transfer east of Hormuz",
+      "source": "報道",
+      "title": "Iran Claims 2 Oil Tankers Exploded Near Strait Of Hormuz - https://houseofsaud.com/",
+      "title_ja": "Iran Claims 2 Oil Tankers Exploded Near Strait Of Hormuz - https://houseofsaud.com/",
       "summarized": false,
-      "url": "https://en.mehrnews.com/news/250021/Two-tankers-explode-during-crude-oil-transfer-east-of-Hormuz",
-      "published": "2026-12-09T17:28:45+00:00",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBpTVNsREhjNUo1TDRibkVMd0FxSi1MdXVWT2lPUXc3Y3NZd3ZFN25kZGlGcGVBSUIxNlRsam5KclZ0YlpiUkJObG9FQ1Q0eDYxeUNveHM4clhfN0JsdnZ3QUI5YncycDg?oc=5",
+      "published": "2026-12-10T08:01:39+00:00",
       "is_incident": false,
       "is_closure": false,
       "side": "iran",
-      "primary": true,
+      "primary": false,
       "sev": "C",
       "sev_why": "参考情報。"
     },
     "usa": {
       "kind": "statement",
-      "source": "State Dept",
-      "title": "Secretary of State Marco Rubio Remarks to the Press",
-      "title_ja": "国務長官マルコ・ルビオ氏の報道陣への声明",
+      "source": "報道",
+      "title": "Trump’s Next Abraham Accord Could Begin at the Strait of Hormuz - The Jerusalem Strategic Tribune",
+      "title_ja": "Trump’s Next Abraham Accord Could Begin at the Strait of Hormuz - The Jerusalem Strategic Tribune",
       "summarized": false,
-      "url": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/secretary-of-state-marco-rubio-remarks-to-the-press-26/",
-      "published": "2026-12-10T03:07:14+00:00",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOcHZEN0ViQnV5N1ZKTDlDcDE3b1dCaUYxRzI3bTJ1TEY3TUZUaTlmSFctSldaVG1NVWlxT3UzOGJDNVB5MFVIQXdRa010RURQc01aSVB0X1I0em40SUVmYk1BUGNhU1VfekR0WnZiaUdXZ04yRkJjNkx2YklvdF9IcGpQc014X0xQY005Vjhn?oc=5",
+      "published": "2026-12-10T12:25:18+00:00",
       "is_incident": false,
       "is_closure": false,
       "side": "usa",
-      "primary": true,
+      "primary": false,
       "sev": "C",
       "sev_why": "参考情報。"
     }
   },
   "feed": [
+    {
+      "kind": "statement",
+      "source": "報道",
+      "title": "Trump’s Next Abraham Accord Could Begin at the Strait of Hormuz - The Jerusalem Strategic Tribune",
+      "title_ja": "Trump’s Next Abraham Accord Could Begin at the Strait of Hormuz - The Jerusalem Strategic Tribune",
+      "summarized": false,
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOcHZEN0ViQnV5N1ZKTDlDcDE3b1dCaUYxRzI3bTJ1TEY3TUZUaTlmSFctSldaVG1NVWlxT3UzOGJDNVB5MFVIQXdRa010RURQc01aSVB0X1I0em40SUVmYk1BUGNhU1VfekR0WnZiaUdXZ04yRkJjNkx2YklvdF9IcGpQc014X0xQY005Vjhn?oc=5",
+      "published": "2026-12-10T12:25:18+00:00",
+      "is_incident": false,
+      "is_closure": false,
+      "side": "usa",
+      "primary": false,
+      "sev": "C",
+      "sev_why": "参考情報。"
+    },
+    {
+      "kind": "statement",
+      "source": "報道",
+      "title": "Iran Claims 2 Oil Tankers Exploded Near Strait Of Hormuz - https://houseofsaud.com/",
+      "title_ja": "Iran Claims 2 Oil Tankers Exploded Near Strait Of Hormuz - https://houseofsaud.com/",
+      "summarized": false,
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBpTVNsREhjNUo1TDRibkVMd0FxSi1MdXVWT2lPUXc3Y3NZd3ZFN25kZGlGcGVBSUIxNlRsam5KclZ0YlpiUkJObG9FQ1Q0eDYxeUNveHM4clhfN0JsdnZ3QUI5YncycDg?oc=5",
+      "published": "2026-12-10T08:01:39+00:00",
+      "is_incident": false,
+      "is_closure": false,
+      "side": "iran",
+      "primary": false,
+      "sev": "C",
+      "sev_why": "参考情報。"
+    },
     {
       "kind": "statement",
       "source": "State Dept",
@@ -282,21 +312,6 @@
     },
     {
       "kind": "statement",
-      "source": "Mehr",
-      "title": "Oil tanker burns after mine strike in Strait of Hormuz",
-      "title_ja": "Oil tanker burns after mine strike in Strait of Hormuz",
-      "summarized": false,
-      "url": "https://en.mehrnews.com/news/249996/Oil-tanker-burns-after-mine-strike-in-Strait-of-Hormuz",
-      "published": "2026-12-08T17:35:06+00:00",
-      "is_incident": true,
-      "is_closure": false,
-      "side": "iran",
-      "primary": true,
-      "sev": "A",
-      "sev_why": "船舶への実害。通航への影響が生じ得る。"
-    },
-    {
-      "kind": "statement",
       "source": "報道",
       "title": "Iran claims oil tanker caught fire hitting mine in Hormuz - Roya News",
       "title_ja": "Iran claims oil tanker caught fire hitting mine in Hormuz - Roya News",
@@ -382,19 +397,6 @@
       "is_closure": false,
       "side": "iran",
       "primary": false,
-      "sev": "A",
-      "sev_why": "船舶への実害。通航への影響が生じ得る。"
-    },
-    {
-      "kind": "advisory",
-      "source": "報道",
-      "title": "Qatari LNG Tanker Ablaze After Strike in Strait of Hormuz - Crude Oil Prices Today | OilPrice.com",
-      "title_ja": "Qatari LNG Tanker Ablaze After Strike in Strait of Hormuz - Crude Oil Prices Today | OilPrice.com",
-      "summarized": false,
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQbTVkS0RPSHd3RE81OHJXX1MzTVp5ZTZhZWVoZUQtU2xZR1ZwV3c1Z1lIS0pEZXpTeTJZc2ZzMjFoWWV6Yy03NnZsTk5DMnFRTXJIRUJST1d4T0Q0bEdZS2VfTldlaHEyUVhHOGxiMFlUYWQtWjFGTUpRUVVGV3lxZVJJeTBJVzY1TGtoVjZXVzdPdFlDT0p4aWhRRUpobHIwME5XRmx5OWx6Y0N0TXpZT0V4SdIBuAFBVV95cUxNT0hlOVZTZDV2NkZSTnZIOWJtTjhiOVE0M29rUEx3YUFyOGIzWkxPcHgzc2dlVDB0VWFUSFFiSHlyekdwNC02TkUyeGVobGtLZndMVGlNSXRtYU9ub2pwVGc2YTlWSG9QNmtoendQNmNvNnlnZWJUNm1ZZGxndGU5MlJLcWdIdkRUeG1RM2xoMW9SazBJb2U4Mk5lbWJvbjNtZXdmaEhSRUNzSTZjcVNXbXpsQTZvLUNF?oc=5",
-      "published": "2026-12-08T09:15:00+00:00",
-      "is_incident": true,
-      "is_closure": false,
       "sev": "A",
       "sev_why": "船舶への実害。通航への影響が生じ得る。"
     },
@@ -631,21 +633,19 @@
       "sev_why": "船舶への実害。通航への影響が生じ得る。"
     },
     {
-      "kind": "statement",
+      "kind": "advisory",
       "source": "報道",
-      "title": "Iran, Emboldened by Trump’s Midterm Defeat, Takes a Hard Line on Hormuz - World Politics Review",
-      "title_ja": "Iran, Emboldened by Trump’s Midterm Defeat, Takes a Hard Line on Hormuz - World Politics Review",
+      "title": "Conflict intensifies around Strait of Hormuz as Democrats seek to curb Iran war - Stars and Stripes",
+      "title_ja": "Conflict intensifies around Strait of Hormuz as Democrats seek to curb Iran war - Stars and Stripes",
       "summarized": false,
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE50OHpHLTNBZnRhQVNjcWdDRUQ1c0dlNGJLSHJFajM5T0VQQzZHMW9SMnl0eXBjYWdHWC15TFNoTi16b1dmQ2s0OTJWRW5DTm9Sam5xeWxXXzd6N055WjFHMFUwNkxSUy0zMGcyal9QQXVMYmFra0dTS01R?oc=5",
-      "published": "2026-12-07T14:42:11+00:00",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPMG5PSjRDT3ExNmExNmE5TnF0STZvaUJlRlgzeVZQblhVdHpFX095WmNNbkFFOTQ5eDRzNm5wWm10NlJDTm9jSng5RmVQdGxRVnhEVGowY3pJRlBOY0d1ekt5VFBoS1Vpb2g3WU5BZ29HbktZeHcwRE5xUEQ4a0hNcHBabXRldjJHc3dRZ0hJcFZDTWhPYWgtM19tTjBSTjZQYVF4WGNjeHNrYzU4SGNVbkNSWmdldDVk?oc=5",
+      "published": "2026-12-07T15:45:36+00:00",
       "is_incident": false,
       "is_closure": false,
-      "side": "iran",
-      "primary": false,
-      "sev": "C",
-      "sev_why": "参考情報。"
+      "sev": "B",
+      "sev_why": "警報・報道。"
     }
   ],
-  "updated": "2026-12-10T04:27:55+00:00",
+  "updated": "2026-12-10T20:03:41+00:00",
   "rules_url": "https://github.com/satamainuser/hormuz/blob/main/collect.py"
 }
