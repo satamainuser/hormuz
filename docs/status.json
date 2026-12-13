@@ -16,7 +16,7 @@
   "tiles": {
     "ais_visible_cargo": 0,
     "advisories_7d": 25,
-    "incidents_30d": 10,
+    "incidents_30d": 9,
     "brent": {
       "price": 83.04,
       "change_pct": -5.82
@@ -25,31 +25,31 @@
   },
   "closure_talk_90d": 7,
   "days_since_change": 0,
-  "days_logged": 152,
+  "days_logged": 153,
   "statements": {
     "iran": {
       "kind": "statement",
-      "source": "Mehr",
-      "title": "Supertanker burns in southern Hormuz after hitting sea mine",
-      "title_ja": "Supertanker burns in southern Hormuz after hitting sea mine",
+      "source": "IRNA",
+      "title": "IRGC spokesperson mocks US military loses in Strait of Hormuz",
+      "title_ja": "IRGC spokesperson mocks US military loses in Strait of Hormuz",
       "summarized": false,
-      "url": "https://en.mehrnews.com/news/250062/Supertanker-burns-in-southern-Hormuz-after-hitting-sea-mine",
-      "published": "2026-12-12T12:42:07+00:00",
-      "is_incident": true,
+      "url": "https://en.irna.ir/news/86348162/IRGC-spokesperson-mocks-US-military-loses-in-Strait-of-Hormuz",
+      "published": "2026-12-13T06:03:14+00:00",
+      "is_incident": false,
       "is_closure": false,
       "side": "iran",
       "primary": true,
-      "sev": "A",
-      "sev_why": "船舶への実害。通航への影響が生じ得る。"
+      "sev": "C",
+      "sev_why": "参考情報。"
     },
     "usa": {
       "kind": "statement",
       "source": "報道",
-      "title": "Hormuz F-16 Radar Lock: CNN Reports It, the Pentagon Won’t Confirm - MiGFlug",
-      "title_ja": "Hormuz F-16 Radar Lock: CNN Reports It, the Pentagon Won’t Confirm - MiGFlug",
+      "title": "'Wrecked US Aircraft Fills Hormuz': Iran Taunts Trump After Shooting Down 59th Us Spy Aircraft - The Times of India",
+      "title_ja": "'Wrecked US Aircraft Fills Hormuz': Iran Taunts Trump After Shooting Down 59th Us Spy Aircraft - The Times of India",
       "summarized": false,
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPb0lrYVlRc21fTExCUkExV1hNOGZaaGNGemRsb0FHVHk3UDdyTnpVem0yVjhWQU0xcVIxODNOUE5hYUdZV3Y2aGptSnNHMl9SNXJlYzFEMUJuLWNPZXpfMHZvY2Jwa01DTGlyZV9Rb01BZTNPenJOQmlDRU5MMGVHNmtoT1NRNVYwSjdqZW1OUl9IV3BfR21wdkc1YWp2YzFWT1B5ZlBn?oc=5",
-      "published": "2026-12-11T14:35:01+00:00",
+      "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPQ1pQT2hDaDhERDFQbHZ1YWtkQ3FBQ2JFOU5sMnozdjJNUGkwdzZMbDRxLXlSM1JjZmxRYk8yVlhlZGhJcEV5bV9YUjZKTzVubktXLVVRZ01Mbmo0T3VZb2tpVHRYUnZ2Tkx3Y1U1ZDZEQ3VwU3FGdzBVQjlYOWxPWnE3V05CdTdYODVyR19JVFpHSFJwdE05Z1hCWW5nQmlOc1Z0TTgydDdVYzlhRklsUTU1MHdfU1lLWnVmLTFLVGk2cUZWRFhHSzd5NnRaQ090QmZWWXFubHMzcE1VcGZkVVVaWHBFR093TndhSG9nR3pac2FmbVRyYW82R0puYmFmSGfSAYcCQVVfeXFMTkJzY2R0eDhSZDJTd2VveDJpR0p4bmlsc3RKejg4dzc2R0ZNeDJaZktxbWZJMnMtRXEyVXB3YVlrLTktT2J5OFFrLW9jbzZ5X01lWmJpeFZQdlpUNUZ0aUdOU2xTMzhrMHdrT0pkaGRzMjRWTDNyN2hKX2UweVNNelR3V2dBZE5NSjNVQy1JWDBWNGhoaFhTYkdHdk9JblNEbkhSVlVVclhGYnRDU01PaTBPWExfVENZSzNJWGFCUFhVaDZnZTJ0TkdoaHdldnJnMHJOUGZESHlhdFJVckd0cUp0TnYwOUhYcTZIVUphVzQtOUR0TXlzV1UxRTlHYlJjSGUzYThzRmM?oc=5",
+      "published": "2026-12-13T05:17:01+00:00",
       "is_incident": false,
       "is_closure": false,
       "side": "usa",
@@ -59,6 +59,51 @@
     }
   },
   "feed": [
+    {
+      "kind": "statement",
+      "source": "IRNA",
+      "title": "IRGC spokesperson mocks US military loses in Strait of Hormuz",
+      "title_ja": "IRGC spokesperson mocks US military loses in Strait of Hormuz",
+      "summarized": false,
+      "url": "https://en.irna.ir/news/86348162/IRGC-spokesperson-mocks-US-military-loses-in-Strait-of-Hormuz",
+      "published": "2026-12-13T06:03:14+00:00",
+      "is_incident": false,
+      "is_closure": false,
+      "side": "iran",
+      "primary": true,
+      "sev": "C",
+      "sev_why": "参考情報。"
+    },
+    {
+      "kind": "statement",
+      "source": "Mehr",
+      "title": "\"Welcome back to the same old cycle!\": IRGC spox mocks US",
+      "title_ja": "\"Welcome back to the same old cycle!\": IRGC spox mocks US",
+      "summarized": false,
+      "url": "https://en.mehrnews.com/news/250077/Welcome-back-to-the-same-old-cycle-IRGC-spox",
+      "published": "2026-12-13T05:22:41+00:00",
+      "is_incident": false,
+      "is_closure": false,
+      "side": "iran",
+      "primary": true,
+      "sev": "C",
+      "sev_why": "参考情報。"
+    },
+    {
+      "kind": "statement",
+      "source": "報道",
+      "title": "'Wrecked US Aircraft Fills Hormuz': Iran Taunts Trump After Shooting Down 59th Us Spy Aircraft - The Times of India",
+      "title_ja": "'Wrecked US Aircraft Fills Hormuz': Iran Taunts Trump After Shooting Down 59th Us Spy Aircraft - The Times of India",
+      "summarized": false,
+      "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPQ1pQT2hDaDhERDFQbHZ1YWtkQ3FBQ2JFOU5sMnozdjJNUGkwdzZMbDRxLXlSM1JjZmxRYk8yVlhlZGhJcEV5bV9YUjZKTzVubktXLVVRZ01Mbmo0T3VZb2tpVHRYUnZ2Tkx3Y1U1ZDZEQ3VwU3FGdzBVQjlYOWxPWnE3V05CdTdYODVyR19JVFpHSFJwdE05Z1hCWW5nQmlOc1Z0TTgydDdVYzlhRklsUTU1MHdfU1lLWnVmLTFLVGk2cUZWRFhHSzd5NnRaQ090QmZWWXFubHMzcE1VcGZkVVVaWHBFR093TndhSG9nR3pac2FmbVRyYW82R0puYmFmSGfSAYcCQVVfeXFMTkJzY2R0eDhSZDJTd2VveDJpR0p4bmlsc3RKejg4dzc2R0ZNeDJaZktxbWZJMnMtRXEyVXB3YVlrLTktT2J5OFFrLW9jbzZ5X01lWmJpeFZQdlpUNUZ0aUdOU2xTMzhrMHdrT0pkaGRzMjRWTDNyN2hKX2UweVNNelR3V2dBZE5NSjNVQy1JWDBWNGhoaFhTYkdHdk9JblNEbkhSVlVVclhGYnRDU01PaTBPWExfVENZSzNJWGFCUFhVaDZnZTJ0TkdoaHdldnJnMHJOUGZESHlhdFJVckd0cUp0TnYwOUhYcTZIVUphVzQtOUR0TXlzV1UxRTlHYlJjSGUzYThzRmM?oc=5",
+      "published": "2026-12-13T05:17:01+00:00",
+      "is_incident": false,
+      "is_closure": false,
+      "side": "usa",
+      "primary": false,
+      "sev": "C",
+      "sev_why": "参考情報。"
+    },
     {
       "kind": "statement",
       "source": "Mehr",
@@ -107,6 +152,21 @@
     {
       "kind": "statement",
       "source": "報道",
+      "title": "Iran’s Revolutionary Guards say supertanker hit mine in Strait of Hormuz - Iran International",
+      "title_ja": "Iran’s Revolutionary Guards say supertanker hit mine in Strait of Hormuz - Iran International",
+      "summarized": false,
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5teE9xOF9mNHZwOHFfSHczYV9uM1V2OVB1bkpGalRnMVJURWNGNURsNUZ5TVpvbmJPd2FYQ2I2eUlxaWsxWHBZTjU4MHktTkc4U0E?oc=5",
+      "published": "2026-12-12T10:50:18+00:00",
+      "is_incident": true,
+      "is_closure": false,
+      "side": "iran",
+      "primary": false,
+      "sev": "A",
+      "sev_why": "船舶への実害。通航への影響が生じ得る。"
+    },
+    {
+      "kind": "statement",
+      "source": "報道",
       "title": "IRGC says two oil tankers hit naval mines in Strait of Hormuz - Trend News Agency",
       "title_ja": "IRGC says two oil tankers hit naval mines in Strait of Hormuz - Trend News Agency",
       "summarized": false,
@@ -126,7 +186,7 @@
       "title_ja": "図解：国別ホルムズ海峡の石油貿易－ビジュアルキャピタリスト",
       "summarized": false,
       "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQeU1tdWFDbEwyc2R5ZEFYN3Y4Q3czZEZKX2ZMWUZWUjVDaHljOVZXY1dTX1h1LXFMSlNJcGtad1VURWhBaHFPWm5nNmY5YzJDX1B1RU1ISDFKWEs1US1TNkptS3lIYXVyWUZsdUM4OTFzRk8zOU1abWE5M3IwV0dtX2VqWlhBUW5mbERvOVVoU2EyR25PQk5qbk9PNXBfbmZ3NTFlR1hXVVZNUQ?oc=5",
-      "published": "2026-12-11T23:22:38+00:00",
+      "published": "2026-12-12T05:08:08+00:00",
       "is_incident": false,
       "is_closure": false,
       "sev": "B",
@@ -146,6 +206,19 @@
       "primary": false,
       "sev": "A",
       "sev_why": "船舶への実害。通航への影響が生じ得る。"
+    },
+    {
+      "kind": "advisory",
+      "source": "報道",
+      "title": "Strait of Hormuz crisis: US redirects 170 ships as blockade of Iran continues - Gulf News",
+      "title_ja": "Strait of Hormuz crisis: US redirects 170 ships as blockade of Iran continues - Gulf News",
+      "summarized": false,
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOT3R6Vm5sZDlxZ052NXRIazZSVGJWaGxKNzMzMnJFOWhCVVRCQUtORzRXR1F2Sy1yM3RYZllNMVRyb3NTd0pVbzgxM1dCN1RESlVCVko5TUt2N2ZiSnE5RHktYW9uUzZfbTBVUU5LOWQ2Qks5UWROUFlpNlI4YnY0dFlVNHhQUXg1RS1vVGpNVGdjNzJuTGYzR3V3SFlVMjJGOHAyU2R1aF9jQ3BCVHF2WDBDT2QyS0VDcTF1OdIBzwFBVV95cUxNRFBUWU8wRFMwNUpMN3UwM0JURFM4RTBWeGxYSGFyZ0ZKdGxoMklGRW9QRGYyOTh0cVMyczRQZlotd2lvckp2NWV5Q3VDUFY5OE14Y21VdlZJc1NYeE9wMkhvVjdoSXEtckhUT3dWZDhjVllDWmVFMzZiZVEyaVJyYzZMUmxiWlVqUHdBQ2pZZV84aE02bUJ5SmhTM1BZQlZkY3ZYT2FmdVBDMFJUbURnY0hOVW8zVTltZE1KQVMyNHg1MVkxTlN0UmN1a1pvblk?oc=5",
+      "published": "2026-12-11T18:13:01+00:00",
+      "is_incident": false,
+      "is_closure": true,
+      "sev": "S",
+      "sev_why": "閉鎖に言及した警報・報道。最優先。"
     },
     {
       "kind": "advisory",
@@ -189,19 +262,17 @@
       "sev_why": "参考情報。"
     },
     {
-      "kind": "statement",
-      "source": "IRNA",
-      "title": "Your second REMUS 600 says hi: IRGC mocks CENTCOM chief",
-      "title_ja": "Your second REMUS 600 says hi: IRGC mocks CENTCOM chief",
+      "kind": "advisory",
+      "source": "報道",
+      "title": "Strait of Hormuz shipping traffic down 80% from pre-war levels: UK maritime agency - Anadolu Ajansı",
+      "title_ja": "Strait of Hormuz shipping traffic down 80% from pre-war levels: UK maritime agency - Anadolu Ajansı",
       "summarized": false,
-      "url": "https://en.irna.ir/news/86347029/Your-second-REMUS-600-says-hi-IRGC-mocks-CENTCOM-chief",
-      "published": "2026-12-11T13:57:58+00:00",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPQ2s1cUgweWFYNV9Lczh0MmNSSzQ3c0QzODJzVFJMWFlTVzR1MXhiZGc4WXlzc0RjUEMybDRtc01EOVJJYWxvbTA5bmRIUHJzam1nYjl4dUxtaldzLWhQTUxmeGZjWkFoUjZQbTRQUlNuQzFUeTZjWDgyTUVVNkZlNDRLR2tvOWpOeXd6RXhINVkzdFoyRjlNclRVZmxlWTdpVTdBUnNKWlprWHBVYTNjY0ZHVnY5OVFtX0dfcVFtaVBoRld3OVRR?oc=5",
+      "published": "2026-12-11T14:29:49+00:00",
       "is_incident": false,
       "is_closure": false,
-      "side": "iran",
-      "primary": true,
-      "sev": "C",
-      "sev_why": "参考情報。"
+      "sev": "B",
+      "sev_why": "警報・報道。"
     },
     {
       "kind": "statement",
@@ -234,21 +305,6 @@
     {
       "kind": "statement",
       "source": "報道",
-      "title": "Two oil tankers explode after hitting naval mines in Strait of Hormuz, Iran says - Latest news from Azerbaijan",
-      "title_ja": "Two oil tankers explode after hitting naval mines in Strait of Hormuz, Iran says - Latest news from Azerbaijan",
-      "summarized": false,
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOVFNVSW80bUZzdkVTRnFza3VfWWVxdFFHaTItYXNFLVBobVN4cXMwTnNtOElLRVM5YWd5VkF6MEJjMEU2cnItejNRMGI2VWt4cXRQbnNleWNtVm5jeFFNVWdEb3lodHM3MlcxTmhBaFFac19PN3V3VTF2Tmd0VkZTZy1XZGVoYW1xOU9FNmpQNldiaDZZQlN2cXFPQ3JUXzUxR3c?oc=5",
-      "published": "2026-12-11T10:27:06+00:00",
-      "is_incident": true,
-      "is_closure": false,
-      "side": "iran",
-      "primary": false,
-      "sev": "A",
-      "sev_why": "船舶への実害。通航への影響が生じ得る。"
-    },
-    {
-      "kind": "statement",
-      "source": "報道",
       "title": "Iran Shoots Down US MQM-170 Drone Over Strait of Hormuz Using Electronic Warfare - اسلام تايمز",
       "title_ja": "Iran Shoots Down US MQM-170 Drone Over Strait of Hormuz Using Electronic Warfare - اسلام تايمز",
       "summarized": false,
@@ -260,21 +316,6 @@
       "primary": false,
       "sev": "A",
       "sev_why": "船舶への実害。通航への影響が生じ得る。"
-    },
-    {
-      "kind": "statement",
-      "source": "Mehr",
-      "title": "Two more violating tankers explode in Hormuz: IRGC Navy",
-      "title_ja": "Two more violating tankers explode in Hormuz: IRGC Navy",
-      "summarized": false,
-      "url": "https://en.mehrnews.com/news/250043/Teo-more-violating-tankers-explode-in-Hormuz-IRGC-Navy",
-      "published": "2026-12-11T10:10:56+00:00",
-      "is_incident": false,
-      "is_closure": false,
-      "side": "iran",
-      "primary": true,
-      "sev": "C",
-      "sev_why": "参考情報。"
     },
     {
       "kind": "statement",
@@ -380,15 +421,15 @@
     {
       "kind": "advisory",
       "source": "報道",
-      "title": "'Big concern': How the Iran war and Strait of Hormuz closure could drive up prices for helium, fertilizer and other goods - ABC News - Breaking News, Latest News and Videos",
-      "title_ja": "「大きな懸念」：イラン戦争とホルムズ海峡封鎖がヘリウム、肥料その他の商品価格上昇を招く可能性",
+      "title": "How the Strait of Hormuz Crisis Rewired the World’s Energy - The National Interest",
+      "title_ja": "How the Strait of Hormuz Crisis Rewired the World’s Energy - The National Interest",
       "summarized": false,
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPWUEwbGQzcGczbVRKcXRoNHB3QmtLMENVMzFfd0xnWmN3aWRILU5CRTRWR0pFdnhQdGFsLXJwa01WR2N1S0JCQUxxdFRkRGZHaWFlakYxMk1YdDBCRDFXQjhDeFNMZmlyWnFsVjFaY21FZUdNdDg1RXdKM1JSb19jVVFTVTJFREFfRFN3TTRVbzNpY21mYXdZVmhwYl9wM0JrTGRvLUJ30gGrAUFVX3lxTE13aGdnRGlNem9jTGFaMTYwZjc3SVZ3bGFhYVhQVnVXVVJQZ2lzVHFqT3VONnBFbWpGVUw2VE52U0xSTmozSGJSM2d6dEF6Z2FiZjF3VWdMdHRUcWRYYjhKRjltNGVNeElDNGY2UVlvLVZRUkJrZGxvTERNRDF0MUk1dTRUWWFMNnpTWTM0b1BHU0JLeTBBZVJON2s2dE5jblB5Nzl5dEFiMnNPcw?oc=5",
-      "published": "2026-12-10T12:51:45+00:00",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPVEpfNWpXMTVOUE1uVVZ3QVpDNWpaMFpNclo5TTg3Y0J5Smo0M2RhRTNHd3llS2xMOUFtWTd4a0U1alhoNlRkdTRLaFd5X1JyMHBqeG9XcnRmUTVqVmgwODFzcUN0Vmk0ODlzT2Y1REJPZnN0eGtkUE5LMXBCbzNxQk9EYlZZLW5RaWVfYTc5eDdMeVp6YWZBb0xJdWQwTTgtWi1pNnFSYw?oc=5",
+      "published": "2026-12-10T13:04:23+00:00",
       "is_incident": false,
-      "is_closure": true,
-      "sev": "S",
-      "sev_why": "閉鎖に言及した警報・報道。最優先。"
+      "is_closure": false,
+      "sev": "B",
+      "sev_why": "警報・報道。"
     },
     {
       "kind": "advisory",
@@ -417,19 +458,6 @@
       "primary": false,
       "sev": "C",
       "sev_why": "参考情報。"
-    },
-    {
-      "kind": "advisory",
-      "source": "報道",
-      "title": "Iran Claims 2 Oil Tankers Exploded Near Strait Of Hormuz - https://houseofsaud.com/",
-      "title_ja": "Iran Claims 2 Oil Tankers Exploded Near Strait Of Hormuz - https://houseofsaud.com/",
-      "summarized": false,
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBpTVNsREhjNUo1TDRibkVMd0FxSi1MdXVWT2lPUXc3Y3NZd3ZFN25kZGlGcGVBSUIxNlRsam5KclZ0YlpiUkJObG9FQ1Q0eDYxeUNveHM4clhfN0JsdnZ3QUI5YncycDg?oc=5",
-      "published": "2026-12-10T08:01:39+00:00",
-      "is_incident": false,
-      "is_closure": false,
-      "sev": "B",
-      "sev_why": "警報・報道。"
     },
     {
       "kind": "statement",
@@ -522,21 +550,6 @@
     {
       "kind": "statement",
       "source": "報道",
-      "title": "Iran Claims 7 Tankers Hit Strait Of Hormuz Mines, US Denies - https://houseofsaud.com/",
-      "title_ja": "Iran Claims 7 Tankers Hit Strait Of Hormuz Mines, US Denies - https://houseofsaud.com/",
-      "summarized": false,
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5DUTd3UUc4Mk9QVWl6bHpreFNrVkNveTg5TkFZYUdETGJVa2MzNWd6Z0dYWmQtcFdDSjhBalcxdFZDVFBpQ1hJN1lQWkhsb3Q3ODd1YTJwMjdaVGcyMEJoeUh3QldOZFRUamZva1I5TGdMSDk1R09vSmhn?oc=5",
-      "published": "2026-12-08T23:45:38+00:00",
-      "is_incident": true,
-      "is_closure": false,
-      "side": "iran",
-      "primary": false,
-      "sev": "A",
-      "sev_why": "船舶への実害。通航への影響が生じ得る。"
-    },
-    {
-      "kind": "statement",
-      "source": "報道",
       "title": "TAC Right Now: As Hormuz Heats Up, Will Trump Restart War? w/ Robert Wright - The American Conservative",
       "title_ja": "TAC Right Now: As Hormuz Heats Up, Will Trump Restart War? w/ Robert Wright - The American Conservative",
       "summarized": false,
@@ -545,6 +558,21 @@
       "is_incident": false,
       "is_closure": false,
       "side": "usa",
+      "primary": false,
+      "sev": "C",
+      "sev_why": "参考情報。"
+    },
+    {
+      "kind": "statement",
+      "source": "報道",
+      "title": "Iran announced: A US F-16 was shot down in Hormuz. - Haberler.com",
+      "title_ja": "Iran announced: A US F-16 was shot down in Hormuz. - Haberler.com",
+      "summarized": false,
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNdmoyWVRjeXZHanhTbklWb0U4d0FWMktaU0dFNFVNQ1c5NGc5d1o5VzNldlRDZVhLZHVmaDg4RlpJcElzRzZyazFBUnhzZ1JsWHczcUZ5anoxWk5XNTl4d3E0ZFdzUHNtQlpGWE15TkNucFM3RGIyX0JmeUlIdm1iQ2NKRldaVXJo?oc=5",
+      "published": "2026-12-08T18:39:34+00:00",
+      "is_incident": false,
+      "is_closure": false,
+      "side": "iran",
       "primary": false,
       "sev": "C",
       "sev_why": "参考情報。"
@@ -595,49 +623,19 @@
       "sev_why": "船舶への実害。通航への影響が生じ得る。"
     },
     {
-      "kind": "statement",
-      "source": "報道",
-      "title": "'Trump, This Is Your Defeat': IRGC Gen. Mohebbi Enters Hormuz In Broad Daylight, Challenges US Navy - The Times of India",
-      "title_ja": "'Trump, This Is Your Defeat': IRGC Gen. Mohebbi Enters Hormuz In Broad Daylight, Challenges US Navy - The Times of India",
-      "summarized": false,
-      "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxPc1NySXRqUzV0ak9fOWU0alppdndnNklxUU01M0lobHMxNUpBYTlfNWpNemx5NzFwVWpZdS1VVmVXdFhxN2xjNmpGdy16bzFaclpGNjZVM1lsWGN1OEstQUJscjlQeXJGOWZTR3ZSd3A3MFdfQVdBaG9HWnB2Snd6MDhHTjA0SEVZRnVSWnl5clJPdlhIeGU1dElXTWZfNGxTeTBxUmhseXdSZkZRcEt3NDdEekpvSVRzR1VUQkl4SHZqbThIaV81VFpDLVhQQ0wyOVNFM0ZENGJ6eUcyNkJMeUFFTnBPeF9vWUtLTDNlNURFMDRrb0ZrdnZaWUk4YWF1WFdwedIBigJBVV95cUxNN2piSktDTjRFVGt1QmRoLXZtLXl0T1MzLXo1MDM4Ty1jRDJLS2t3WTdyeEdtRXZBSDZPM0FwSDhpejlycTV6YXVLcDNJdTNQbkU3dmhSbTNOalA1NXNaeXNPNkIzamtfVGhuem5JTFNqenktVUY4eDNpU0Q4UDV3QjlSbl9TZWF5MDBaQU5YYThWemJiSUpucU5qOHZCY3BpaGVFdTVjemFyY3RfMGphWlctU29ra3I1dEZCT1l6REhibTFLYlpQN3U5aXdTS19lUXhLdjB5TWpPRFlmVnZxSXkxeERCWmJMSjdoQ1BzVmpteEhxc2NPOVNUWWVGTHFBZkNDdGZvSWR5UQ?oc=5",
-      "published": "2026-12-08T09:57:01+00:00",
-      "is_incident": false,
-      "is_closure": false,
-      "side": "usa",
-      "primary": false,
-      "sev": "C",
-      "sev_why": "参考情報。"
-    },
-    {
       "kind": "advisory",
       "source": "報道",
-      "title": "Qatari LNG Tanker Ablaze After Strike in Strait of Hormuz - Crude Oil Prices Today | OilPrice.com",
-      "title_ja": "Qatari LNG Tanker Ablaze After Strike in Strait of Hormuz - Crude Oil Prices Today | OilPrice.com",
+      "title": "Former British ambassador smokes shisha at the Strait of Hormuz - Al Jazeera",
+      "title_ja": "Former British ambassador smokes shisha at the Strait of Hormuz - Al Jazeera",
       "summarized": false,
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQbTVkS0RPSHd3RE81OHJXX1MzTVp5ZTZhZWVoZUQtU2xZR1ZwV3c1Z1lIS0pEZXpTeTJZc2ZzMjFoWWV6Yy03NnZsTk5DMnFRTXJIRUJST1d4T0Q0bEdZS2VfTldlaHEyUVhHOGxiMFlUYWQtWjFGTUpRUVVGV3lxZVJJeTBJVzY1TGtoVjZXVzdPdFlDT0p4aWhRRUpobHIwME5XRmx5OWx6Y0N0TXpZT0V4SdIBuAFBVV95cUxNT0hlOVZTZDV2NkZSTnZIOWJtTjhiOVE0M29rUEx3YUFyOGIzWkxPcHgzc2dlVDB0VWFUSFFiSHlyekdwNC02TkUyeGVobGtLZndMVGlNSXRtYU9ub2pwVGc2YTlWSG9QNmtoendQNmNvNnlnZWJUNm1ZZGxndGU5MlJLcWdIdkRUeG1RM2xoMW9SazBJb2U4Mk5lbWJvbjNtZXdmaEhSRUNzSTZjcVNXbXpsQTZvLUNF?oc=5",
-      "published": "2026-12-08T09:15:00+00:00",
-      "is_incident": true,
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQeU1SMzFYY3ZoVFltYzBKbzhkRC0wXzhYRUNVNUE2YmFfOUQtYjZVajVkR1lyZTV6djIzMGVUUzVKSEZYa2s0RW53Vms1NUptaktQT2duVzlaSWVHQ1BFeW83NzNiYVFIaFk4bkcya0hFUEYzbG1FaVB1azJnN3lQTThNRTZIcEVjLUc0V0Q5WXcxX3hzQXkxS1dOWXUwQ05QM0xaNmFaSWc0RnFaQXJlY0xtWnLSAboBQVVfeXFMTVI3cW4wRUpIaHdWdVdKQ3U1MElaLVVKbzlxSzVndDRWdXU2LVVhNVdfclpjRHJ3Rml5ZUpGcTdmbm04RHVtWTZjVzBQd2VCYTdBdTR3YTJIS1pLUGExSWJjUUlwa2hQU193RnQyd05oeHhZOVp5S25VTVdMWGxUOC1wbS0wSDVwakNnQmY3RW5JdkViWFZyRW1kU05ETmFTY2dQQ0NxSDhBRGloMnE1THVxS1JlM2VKQVpR?oc=5",
+      "published": "2026-12-08T15:23:19+00:00",
+      "is_incident": false,
       "is_closure": false,
-      "sev": "A",
-      "sev_why": "船舶への実害。通航への影響が生じ得る。"
-    },
-    {
-      "kind": "statement",
-      "source": "報道",
-      "title": "LNG tanker attacked in Hormuz as Vance says U.S. not eyeing ‘major combat operations’ against Iran - CNBC",
-      "title_ja": "LNG tanker attacked in Hormuz as Vance says U.S. not eyeing ‘major combat operations’ against Iran - CNBC",
-      "summarized": false,
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE83TVlKT0t6Z2M4OXNjY1BRemN5X0NkbFBQV0p6ZWxOZTgzclg3VjFxdmh2RklkNG9fNEJ5R2w1RWliTEpFRlFibVRoRHVBY2swRmJveDdleE5IcWJkRUk3emhXLVRjbDNhcWxOLUZZNNIBdEFVX3lxTE9rMlBpQWF6UjdvT1lySDNrRE9YbF9TaS01MWEzUkpaRVpNWW1uaWVMUmlQY1Z2U1d5TFhrZWNocGpycVo0ckJKRVpjaTdla0dEUWRLRlBWUlpxSUJPWFVNWERYYV9ZNjdZU2x6U0xUVVRrR0c2?oc=5",
-      "published": "2026-12-08T07:53:49+00:00",
-      "is_incident": true,
-      "is_closure": false,
-      "side": "usa",
-      "primary": false,
-      "sev": "A",
-      "sev_why": "船舶への実害。通航への影響が生じ得る。"
+      "sev": "B",
+      "sev_why": "警報・報道。"
     }
   ],
-  "updated": "2026-12-12T19:58:25+00:00",
+  "updated": "2026-12-13T08:27:43+00:00",
   "rules_url": "https://github.com/satamainuser/hormuz/blob/main/collect.py"
 }
