@@ -16,10 +16,10 @@
   "tiles": {
     "ais_visible_cargo": 0,
     "advisories_7d": 25,
-    "incidents_30d": 12,
+    "incidents_30d": 11,
     "brent": {
-      "price": 87.57,
-      "change_pct": 3.51
+      "price": 87.46,
+      "change_pct": 3.38
     },
     "feeds_alive": "3/4"
   },
@@ -62,11 +62,24 @@
     {
       "kind": "advisory",
       "source": "報道",
+      "title": "Key legal considerations for addressing the Strait of Hormuz crisis - Brookings",
+      "title_ja": "Key legal considerations for addressing the Strait of Hormuz crisis - Brookings",
+      "summarized": false,
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQM0dqQzVtLUNDZlhvZlVSZ005S3ByalltQlhFRWEycy1tS1ZsdDRIT3BGRHRLTUYxSmhuVGRGbk51TDhkcEJIemFleFA4TVA4REhTVlludEJCaHpIVFdkYXRaaXc4YVc4UktaQjB2NGtpcm1ZUHBOUjlMR0VqaEx3V0JUbEJ0TGNlUU9DVHJVbEN4NDlob2RBdjNGbVRuMjdJbkJSZjdR?oc=5",
+      "published": "2026-12-17T20:36:10+00:00",
+      "is_incident": false,
+      "is_closure": false,
+      "sev": "B",
+      "sev_why": "警報・報道。"
+    },
+    {
+      "kind": "advisory",
+      "source": "報道",
       "title": "What could Iran’s ‘new phase’ for the Strait of Hormuz look like? - Al Jazeera",
       "title_ja": "What could Iran’s ‘new phase’ for the Strait of Hormuz look like? - Al Jazeera",
       "summarized": false,
       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQclBVTHIwRmt1amZpVlJoTTZ2R2x1UDNOU1JQUE9LWG9razhYQUVHUk55eklBTllYNFFpTHNNbEJRMjI3MmN4ZDlZZ0ttV3ZtTUhkM195OVhTSmFRUFdTMTBRTTVLM3pjR1RNU295SlV5dHNMd1Vvd2JpbUZEckxKZW44QWZMb3RRamt3QlZadWFSWWI2TWpqU21rYmQ2YU1iLUpLMFlSMUVmOWNHTkMtNGZn0gG3AUFVX3lxTE1NeEZ1NHVkb1lfLUJCX0gxTWtqOHVITld0amdvMTRpc3NleUNTQ3pCV1ZUNGF6Y2hkT0xXOFZLcHI3N1N3U1VmMFRVU3I1WU9HZEx2cjh5TDhFM1Y1Qk5RbjBKeGFpTl85VE1lVVNzVHlONHp0dXlEMXRxeW5JZ3FFXy1fcEJVTlBZSHk3Z1VwMC1YM0dxTThZVUhleGdxVU1pQVV1NEFZUmJRdE1kX1NIaU1EN2Uzbw?oc=5",
-      "published": "2026-12-17T15:56:15+00:00",
+      "published": "2026-12-17T15:58:02+00:00",
       "is_incident": false,
       "is_closure": false,
       "sev": "B",
@@ -86,6 +99,21 @@
       "primary": true,
       "sev": "A",
       "sev_why": "船舶への実害。通航への影響が生じ得る。"
+    },
+    {
+      "kind": "statement",
+      "source": "報道",
+      "title": "IRGC declares ‘new era in maritime’ control as 4 ships explode in Strait of Hormuz - Washington Times",
+      "title_ja": "IRGC declares ‘new era in maritime’ control as 4 ships explode in Strait of Hormuz - Washington Times",
+      "summarized": false,
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNekVlWlN0Ulc3Y09jVjZDMFd5RnZrRnlnazlqbEVzTjM0a09LS1RONDFZUjF1NWlGakRTU2lxcHNkUE40UHVDY3J6ZHVjOHptYmY3Xzc5LXEwRkZaWk5TV2hUdkhETVM4eXotRVVFekZLaVh0TFM5eGk0X2tQdzZPOUZMYjJiY2NvWWtzRk9rSHpwa1dTV3NEa2R5UVJ4WDN6aF9jZzZBR3RZOWZMYkk4LXlVYXhFaHQ3Mnc?oc=5",
+      "published": "2026-12-17T13:21:14+00:00",
+      "is_incident": false,
+      "is_closure": false,
+      "side": "iran",
+      "primary": false,
+      "sev": "C",
+      "sev_why": "参考情報。"
     },
     {
       "kind": "statement",
@@ -191,6 +219,19 @@
       "sev_why": "船舶への実害。通航への影響が生じ得る。"
     },
     {
+      "kind": "advisory",
+      "source": "報道",
+      "title": "The 12 Hours of Terror on a Tanker Struck in the Strait of Hormuz - WSJ",
+      "title_ja": "The 12 Hours of Terror on a Tanker Struck in the Strait of Hormuz - WSJ",
+      "summarized": false,
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOOXFNUDkxdVM2MkdKVDRpR3JWSlVfWlVneXRWUHhoTm96NldBM0NKbVlYb3lDS28yb3hlcDd0YmRsaHNvU19EQXhkelNLdkNwZnhodWFQekdmYW9YRFBnVnlhVVQ2VDhwdnVUNEFVTFlPRk5Kai1RN0FMX05RTDFtNVRVYUJpczB5UE5VZ0t5RFlsMDkyRjNUNVJXT3AwVFctNU9UOGd3?oc=5",
+      "published": "2026-12-17T08:27:53+00:00",
+      "is_incident": true,
+      "is_closure": false,
+      "sev": "A",
+      "sev_why": "船舶への実害。通航への影響が生じ得る。"
+    },
+    {
       "kind": "statement",
       "source": "報道",
       "title": "IRGC reports 4 tanker explosions in Hormuz, declares 'new phase of management' - 巴士的報",
@@ -277,19 +318,6 @@
       "is_closure": false,
       "side": "iran",
       "primary": false,
-      "sev": "A",
-      "sev_why": "船舶への実害。通航への影響が生じ得る。"
-    },
-    {
-      "kind": "advisory",
-      "source": "報道",
-      "title": "Four oil tankers on fire in Strait of Hormuz, Iran’s IRGC says - The Times of Israel",
-      "title_ja": "Four oil tankers on fire in Strait of Hormuz, Iran’s IRGC says - The Times of Israel",
-      "summarized": false,
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPS2l2eUh0Mkt0NFdzbHkzSElhUUJhOUhoYU9pNVJpZE4ybTdaZURtbHBDcE5LTUZFOTR0WS14QWY4SHYwNENoT2NBNmNRLXU4YTVweGFnNHA1LTVFSjVtQTYzMmk3N2VJNUJ3bW9IT2RlQkpaVFZCak1RdTdkOXJueUlTei1tRGpkWk1sbkZEWGVoMTMyU3E1RXR1T1ZfZkFySVhocU10WDdGQQ?oc=5",
-      "published": "2026-12-16T18:45:03+00:00",
-      "is_incident": true,
-      "is_closure": false,
       "sev": "A",
       "sev_why": "船舶への実害。通航への影響が生じ得る。"
     },
@@ -412,19 +440,6 @@
     {
       "kind": "advisory",
       "source": "報道",
-      "title": "Families of Sailors Killed in the Strait of Hormuz Face Hurdles to Bring Them Home - The New York Times",
-      "title_ja": "Families of Sailors Killed in the Strait of Hormuz Face Hurdles to Bring Them Home - The New York Times",
-      "summarized": false,
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPZ2NDWkN2NUZoVC1UNVJoSWRpeGlLc3Znb0lfdGtnR0NVTWx4emZ6WnJMVDBMcDhycDZBU09WVEpBa1ZuUE93blVzajJXSC1aMHdDRDlpRVZjWi1KTzhzNjFTZTJiUF80OFBISlktbGRFY0QzOGpZX2R2MWJaN09PUmpKXzBIanZlbGltdWpQN3hxb0U?oc=5",
-      "published": "2026-12-16T17:09:26+00:00",
-      "is_incident": false,
-      "is_closure": false,
-      "sev": "B",
-      "sev_why": "警報・報道。"
-    },
-    {
-      "kind": "advisory",
-      "source": "報道",
       "title": "Iran steps up attacks on tankers around Strait of Hormuz to squeeze oil trade - Financial Times",
       "title_ja": "Iran steps up attacks on tankers around Strait of Hormuz to squeeze oil trade - Financial Times",
       "summarized": false,
@@ -494,6 +509,19 @@
       "primary": false,
       "sev": "C",
       "sev_why": "参考情報。"
+    },
+    {
+      "kind": "advisory",
+      "source": "報道",
+      "title": "Families of Sailors Killed in the Strait of Hormuz Face Hurdles to Bring Them Home - The New York Times",
+      "title_ja": "Families of Sailors Killed in the Strait of Hormuz Face Hurdles to Bring Them Home - The New York Times",
+      "summarized": false,
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPZ2NDWkN2NUZoVC1UNVJoSWRpeGlLc3Znb0lfdGtnR0NVTWx4emZ6WnJMVDBMcDhycDZBU09WVEpBa1ZuUE93blVzajJXSC1aMHdDRDlpRVZjWi1KTzhzNjFTZTJiUF80OFBISlktbGRFY0QzOGpZX2R2MWJaN09PUmpKXzBIanZlbGltdWpQN3hxb0U?oc=5",
+      "published": "2026-12-16T10:04:22+00:00",
+      "is_incident": false,
+      "is_closure": false,
+      "sev": "B",
+      "sev_why": "警報・報道。"
     },
     {
       "kind": "advisory",
@@ -612,38 +640,8 @@
       "primary": false,
       "sev": "A",
       "sev_why": "船舶への実害。通航への影響が生じ得る。"
-    },
-    {
-      "kind": "statement",
-      "source": "報道",
-      "title": "Trump reverses Strait of Hormuz toll plan after fresh US strikes on Iran - WJAR",
-      "title_ja": "Trump reverses Strait of Hormuz toll plan after fresh US strikes on Iran - WJAR",
-      "summarized": false,
-      "url": "https://news.google.com/rss/articles/CBMijgNBVV95cUxQRDFfRXdCa3Z0aHNNUmRxeHNISjdmbnZ4bVNpNVF4MXFJRG50V3hyMUxiaUtlOEZOZGU4dy1iX01mU3M1V0o2VTAyZlpYQmpEUVdRaGpoVEZtdmIwTlhWOU1oelc3anJIQnJuaWN2eU1QQmVpenpVYmRhT1lhUlJDOWtQZHNqYXZ6cG1ESEdJY2FBSWQ1ZlNmcVAwRTJ0N3R4SHp0V3Y4SVhUc0NyTHV2S3lHWkl6WGNMZ1lPYzlHcDVKejBvbnhJdXFvcWxzc1dmb2NpY2ZJX2VwaHR4d1hudWRDeG13RnNsZFhHWUNPRmVCUTV2dU1UX0IyYlF1OGZwTXFTZEVlb3hqRjFVTlFodVNBWi1zU1V6QjlHYzN5YUlwLWhkUjM2UmZYbS1NakQ4TVUzVWNfS1dhRnJ4Z2FpS0VOYnB4dzlEYmRlczZyaWZrYUdKZlNqVUxwTDl4cDJhNjFmRmtFTXhBeHAycTRxaGExNGVyQVRWRDVpb1M2dlBEb252SWhKMkdhN1k2QQ?oc=5",
-      "published": "2026-12-16T00:03:32+00:00",
-      "is_incident": true,
-      "is_closure": false,
-      "side": "usa",
-      "primary": false,
-      "sev": "A",
-      "sev_why": "船舶への実害。通航への影響が生じ得る。"
-    },
-    {
-      "kind": "statement",
-      "source": "報道",
-      "title": "Iran beefs up attacks in the Strait of Hormuz as Trump raves about historical US naval blockade - The Weekly Times",
-      "title_ja": "Iran beefs up attacks in the Strait of Hormuz as Trump raves about historical US naval blockade - The Weekly Times",
-      "summarized": false,
-      "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxQTDZ6d2xKNV9qN3BXRmtMQmptcHN0ZFNWbVoxNDVQWkFwdXN4V3gzajd6S3JjbDFVMG1YTGhJQkN4eDhfWTMwTlEzU1ZUSTBQdm5NWFFrUjBObURxVDFRWDNQNDREMS1jUzY2WEY4XzEzR214dkd6UVhJWjlvMlZpaTJxWmE0Zkg3RTFVYndUYWxXYk84UUVLUVRSSTNMYVhoSldTMnlJUF9QS09yTV9QdmxyTU9jN05lX3lScVEzVUh5eUY0V0xaOFdRVTkzWkdlMkdzRVZXUE50bjVNZjl1d2V5c0pkd3d1dzJlcTdRUWtaell1ZW5ZWXc0UkgtMGMyR3M2bzVLVlR3TFk?oc=5",
-      "published": "2026-12-15T23:43:58+00:00",
-      "is_incident": true,
-      "is_closure": true,
-      "side": "iran",
-      "primary": false,
-      "sev": "A",
-      "sev_why": "船舶への実害。通航への影響が生じ得る。"
     }
   ],
-  "updated": "2026-12-17T16:50:55+00:00",
+  "updated": "2026-12-17T21:00:10+00:00",
   "rules_url": "https://github.com/satamainuser/hormuz/blob/main/collect.py"
 }
