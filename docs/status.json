@@ -16,29 +16,29 @@
   "tiles": {
     "ais_visible_cargo": 0,
     "advisories_7d": 25,
-    "incidents_30d": 9,
+    "incidents_30d": 10,
     "brent": {
-      "price": 87.3,
-      "change_pct": -0.47
+      "price": 88.03,
+      "change_pct": 0.36
     },
     "feeds_alive": "3/4"
   },
-  "closure_talk_90d": 7,
+  "closure_talk_90d": 8,
   "days_since_change": 0,
   "days_logged": 158,
   "statements": {
     "iran": {
       "kind": "statement",
-      "source": "Mehr",
-      "title": "US fighter jet reports emergency near Strait of Hormuz",
-      "title_ja": "US fighter jet reports emergency near Strait of Hormuz",
+      "source": "報道",
+      "title": "IRGC Navy signals tougher response to vessels violating Strait of Hormuz regulations - Tehran Times",
+      "title_ja": "IRGC Navy signals tougher response to vessels violating Strait of Hormuz regulations - Tehran Times",
       "summarized": false,
-      "url": "https://en.mehrnews.com/news/250198/US-fighter-jet-reports-emergency-near-Strait-of-Hormuz",
-      "published": "2026-12-18T11:12:13+00:00",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQSEMyd3F1RzBiZkNmQWd1d3liSTBtMzItZDV3Rk5NdTFLS0NfMW1Ndm1ScWVKN2tQb1BpQjF4UlR5LVBDOEFPMEhHNk9ocjRkeDlqNDlQZl9ibEpCQzRwMmFmQVRPZnpEQ0FHR0xlVm9aSldkM1lubkpuYzB2cXN5MDN4T2lMMnV3elVZb3N1cjVHMXJINVM0N0cwbnNtZmpqUElIbQ?oc=5",
+      "published": "2026-12-18T16:20:25+00:00",
       "is_incident": false,
       "is_closure": false,
       "side": "iran",
-      "primary": true,
+      "primary": false,
       "sev": "C",
       "sev_why": "参考情報。"
     },
@@ -59,6 +59,21 @@
     }
   },
   "feed": [
+    {
+      "kind": "statement",
+      "source": "報道",
+      "title": "IRGC Navy signals tougher response to vessels violating Strait of Hormuz regulations - Tehran Times",
+      "title_ja": "IRGC Navy signals tougher response to vessels violating Strait of Hormuz regulations - Tehran Times",
+      "summarized": false,
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQSEMyd3F1RzBiZkNmQWd1d3liSTBtMzItZDV3Rk5NdTFLS0NfMW1Ndm1ScWVKN2tQb1BpQjF4UlR5LVBDOEFPMEhHNk9ocjRkeDlqNDlQZl9ibEpCQzRwMmFmQVRPZnpEQ0FHR0xlVm9aSldkM1lubkpuYzB2cXN5MDN4T2lMMnV3elVZb3N1cjVHMXJINVM0N0cwbnNtZmpqUElIbQ?oc=5",
+      "published": "2026-12-18T16:20:25+00:00",
+      "is_incident": false,
+      "is_closure": false,
+      "side": "iran",
+      "primary": false,
+      "sev": "C",
+      "sev_why": "参考情報。"
+    },
     {
       "kind": "statement",
       "source": "Mehr",
@@ -95,7 +110,7 @@
       "title": "Iran Says Four Oil Tankers Exploded After Hitting Mines in Strait of Hormuz - Kurdistan24",
       "title_ja": "Iran Says Four Oil Tankers Exploded After Hitting Mines in Strait of Hormuz - Kurdistan24",
       "summarized": false,
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQaExUVkR0WTVXbUt2aG95dkdMZi1RdnpnMjdCX1hzNXVKdGxsQnJXS3FyakcxUUQzTVV3aE9wYmRaY05xajA5MHN1YUpJU0pNLXlBTm1XQkF0QjRaMkotVEs5bURQQzJBM1MwLXRtaEppdWRxeUFONlFFNG9VYU5vcFU0R1o3cHd4WVh5VUtRUzZoVE1WTXZ2SHEyNmZzeDFqeTVfSlRLTlJjS29YMEROdG5sUWo0dnJwcFNB?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9WdjFIQnZ1TjhacVdRbHhVeUhrNWdwS1JhWXhGd2hqN3FLeEd3TkNTSVV4M2hvS1Y1M21XX2xvdDJibXI3eGQtOVk2YkRVVTVhUzdXLTRR?oc=5",
       "published": "2026-12-18T10:22:07+00:00",
       "is_incident": true,
       "is_closure": false,
@@ -116,6 +131,19 @@
       "is_closure": false,
       "side": "iran",
       "primary": false,
+      "sev": "A",
+      "sev_why": "船舶への実害。通航への影響が生じ得る。"
+    },
+    {
+      "kind": "advisory",
+      "source": "報道",
+      "title": "Brent oil holds near $90 as Iranian tanker attacks spread beyond Strait of Hormuz - CNBC",
+      "title_ja": "Brent oil holds near $90 as Iranian tanker attacks spread beyond Strait of Hormuz - CNBC",
+      "summarized": false,
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBrdGcxRGszQmVzWG1EQ1MtMml5TVNsNzZOd3dDQ1YwalkzREtNTDhVeDhsZUVZcVhiUm5xNzZRbnZyZU9kdThmZWhQemdnb3FQSndOUmN0dGtOWU8tdDRUXzF0MjFkb0x6OW82OHJidWlvNF9vUzhqUG0xZVTSAYIBQVVfeXFMUFVTeHdfazNlRFZGUmoyWVczLVViSWJic2JlNUZVNF9yZF92Wl8teE15WkNOcWM5d190OFZ5ckt0Z0gzRThGRFFqbjg4MDZVR29BZUJZdXAwcFcyR0NMT0F6SVItWk5kN1FYSElZbVZNUTlvbEVyOUVHLUZWMG1scTBkZw?oc=5",
+      "published": "2026-12-18T09:54:53+00:00",
+      "is_incident": true,
+      "is_closure": false,
       "sev": "A",
       "sev_why": "船舶への実害。通航への影響が生じ得る。"
     },
@@ -297,6 +325,19 @@
       "is_closure": false,
       "sev": "B",
       "sev_why": "警報・報道。"
+    },
+    {
+      "kind": "advisory",
+      "source": "報道",
+      "title": "Iran says ship catches fire after hitting mine near Strait of Hormuz - Anadolu Ajansı",
+      "title_ja": "Iran says ship catches fire after hitting mine near Strait of Hormuz - Anadolu Ajansı",
+      "summarized": false,
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOVEJPRHNKMlA2c3FiWVlZa0ljOTdtUVltMkdhSWgzZXJNbnBLRE1NejRiS1VONXBxejFEcXF3Qkxfc0hQUjE1NUpIMU1jYnNWQ0pDMHN6MWFpeE9BRWdlMGx6TGluMi13N2VKYTZtLTdZMzZ3aHYtdVlBM0VWcDV1c1JHclNKNVZ6S21FZVVzakNfSGNnQWdtQnpIYUR4amxNYndTTVVGRFF6X18tZkZrNUo4QlNtTmc?oc=5",
+      "published": "2026-12-17T18:01:15+00:00",
+      "is_incident": true,
+      "is_closure": false,
+      "sev": "A",
+      "sev_why": "船舶への実害。通航への影響が生じ得る。"
     },
     {
       "kind": "statement",
@@ -593,53 +634,8 @@
       "primary": false,
       "sev": "A",
       "sev_why": "船舶への実害。通航への影響が生じ得る。"
-    },
-    {
-      "kind": "statement",
-      "source": "IRNA",
-      "title": "Iran, China discuss bilateral ties and Strait of Hormuz",
-      "title_ja": "Iran, China discuss bilateral ties and Strait of Hormuz",
-      "summarized": false,
-      "url": "https://en.irna.ir/news/86352041/Iran-China-discuss-bilateral-ties-and-Strait-of-Hormuz",
-      "published": "2026-12-16T18:00:20+00:00",
-      "is_incident": false,
-      "is_closure": false,
-      "side": "iran",
-      "primary": true,
-      "sev": "C",
-      "sev_why": "参考情報。"
-    },
-    {
-      "kind": "statement",
-      "source": "報道",
-      "title": "Four oil tankers on fire in Strait of Hormuz, Iran's IRGC says - The Jerusalem Post",
-      "title_ja": "Four oil tankers on fire in Strait of Hormuz, Iran's IRGC says - The Jerusalem Post",
-      "summarized": false,
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5GMFh0SDdueloxYXRFMHd1cHQybmxYWXhLRG1ETF9VWDFlZ1B1dGpNMllaVFgwSFF0YmI5SnB6YXF4cGRVNElDakRacVZTQm1EdXZ2ZGNXcGVXbldp?oc=5",
-      "published": "2026-12-16T17:56:51+00:00",
-      "is_incident": true,
-      "is_closure": false,
-      "side": "iran",
-      "primary": false,
-      "sev": "A",
-      "sev_why": "船舶への実害。通航への影響が生じ得る。"
-    },
-    {
-      "kind": "statement",
-      "source": "報道",
-      "title": "IRGC says four oil tankers exploded near Strait of Hormuz - Middle East Eye",
-      "title_ja": "IRGC says four oil tankers exploded near Strait of Hormuz - Middle East Eye",
-      "summarized": false,
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPay1LdnJqMU40dUQxcEVwUmxTcldOUDg1TjdUY3FJUHJzM2JacXpVVWVRbjNGbDBSeENUaTFCelh6WVAzNmZ3VXFXNmIwX1NrTzJFVVJTNEpVMmp4SkozemZlZjhzMGJFREh1UVJfYWMxLVdPRUFwYThuX1dPeTNmZlZBZVhUdWJaa3QyTDREblp2VG1PYlV5WC1Ubm9LcU5GUmhhSlB4elFMRVFRbGI3Vw?oc=5",
-      "published": "2026-12-16T17:45:00+00:00",
-      "is_incident": false,
-      "is_closure": false,
-      "side": "iran",
-      "primary": false,
-      "sev": "C",
-      "sev_why": "参考情報。"
     }
   ],
-  "updated": "2026-12-18T13:13:09+00:00",
+  "updated": "2026-12-18T18:18:20+00:00",
   "rules_url": "https://github.com/satamainuser/hormuz/blob/main/collect.py"
 }
