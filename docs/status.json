@@ -25,22 +25,22 @@
   },
   "closure_talk_90d": 6,
   "days_since_change": 0,
-  "days_logged": 159,
+  "days_logged": 160,
   "statements": {
     "iran": {
       "kind": "statement",
       "source": "報道",
-      "title": "2 more oil tankers rocked by explosions in eastern Strait of Hormuz: Iran - A News",
-      "title_ja": "2 more oil tankers rocked by explosions in eastern Strait of Hormuz: Iran - A News",
+      "title": "Iran says 4 tankers exploded in Strait of Hormuz amid maritime crackdown - Chosunbiz",
+      "title_ja": "Iran says 4 tankers exploded in Strait of Hormuz amid maritime crackdown - Chosunbiz",
       "summarized": false,
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxONURweEVUbmxNam1EN0RXdXRTSkhrTnRzRkJBRVdMeXZZSVp4SDFpQmdPZGxsWVpnVUU5SFlZQWR2WV9VaUZiV3ZxbkZQTzV3WV82WWUxWTl1MnFyQ3BNR28zRlFOZXU4UVFJZll4M3IyUFJRMkF1RnVHbXRiTVJuMkFrT2ZROU9MdEpIaXR6bGhOeEprNWp6WWtjRWU0OTl3WHd6b1VYNExOZGVhUDhYY29LZXRFc2tIMFhtc9IBwgFBVV95cUxQQ0RpTnFVMGlEUWhIQ25DaEpxTkt4eWhKS3pubUhFUzN2cmMyVGpWa1FwR2p5emp4UXlqTG1VVTFWeVRFME9GZEJSdmM5WTRMM3E5MUZtRzdnWmVxbkxaaDZWNUEzNkdoeDJqNWs5Ri1FNWFOUk9SZFFJNlNHUWhmeVA5cEkwN1NRemRIUU92dzNDbzhGRG1lOUdZMEZCMWRESXoxRHpHWl9qVkNadU1DVlAzMjhxNmI4SG80b05KOGJXUQ?oc=5",
-      "published": "2026-12-19T17:25:51+00:00",
-      "is_incident": true,
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOLWZmVUliR1k1MlFFcHZoeUJiVk9KM0YtUElDVjhUa044R0I1NDhFU2VqelVvYWdxNmlvWHdGaXJ2bEFDN0tiTHpUT1cxcTBZUVdjYmVQQVlQUG5qS0xiM0JuTTJnUUhFNEQyb2Q0WEZ1S2NSQUdJcGJFeHVIbDl3MGJFVUFEbmZS0gGcAUFVX3lxTE9pZ0pfYjRlQVg0OGRISHRYY0tPRVc2LTdFblZiakhTODVjSThVa2N0VF9zWFJ5WXFRNXRQNVVNVkxDWUNua0xtSG40amhKUnIwaFVWUkpVV2tsWWFOc3o2aTd4bkhZcjNia3V3NlFWVkV0TkJNVVp4by1wXzM5bnRrdE1IT0dzbXh1MlNTeGVsYUFpanZSU0dyYS1LYg?oc=5",
+      "published": "2026-12-19T23:10:00+00:00",
+      "is_incident": false,
       "is_closure": false,
       "side": "iran",
       "primary": false,
-      "sev": "A",
-      "sev_why": "船舶への実害。通航への影響が生じ得る。"
+      "sev": "C",
+      "sev_why": "参考情報。"
     },
     "usa": {
       "kind": "statement",
@@ -49,7 +49,7 @@
       "title_ja": "Will Trump's lifeline be cut off? Iran's push to close Hormuz is paying off - Israel Hayom",
       "summarized": false,
       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPM21vMTFuaWljY2xaM3FkZHpJZkpNb1VxdDl6MGdkYTV5dHRlZTFVaFdOaVhQbXpHbGI0cGN4N0h6QUVBZkRGRGdpOGE5Yi1GbFI0ZEdJc2FnLVhLdUxCTUtzcXBpdlk0UEJVZ2N3Qms5c1NNSzBrOEpUVkUycnc3UGN5MmNmWC1XWWdaaWhWX1lDVjZtWlpqeEZKcnEzYnBpOWN4XzY3QUhFMXlVdkFGajJB?oc=5",
-      "published": "2026-12-19T20:42:23+00:00",
+      "published": "2026-12-19T20:52:05+00:00",
       "is_incident": false,
       "is_closure": true,
       "side": "usa",
@@ -62,11 +62,26 @@
     {
       "kind": "statement",
       "source": "報道",
+      "title": "Iran says 4 tankers exploded in Strait of Hormuz amid maritime crackdown - Chosunbiz",
+      "title_ja": "Iran says 4 tankers exploded in Strait of Hormuz amid maritime crackdown - Chosunbiz",
+      "summarized": false,
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOLWZmVUliR1k1MlFFcHZoeUJiVk9KM0YtUElDVjhUa044R0I1NDhFU2VqelVvYWdxNmlvWHdGaXJ2bEFDN0tiTHpUT1cxcTBZUVdjYmVQQVlQUG5qS0xiM0JuTTJnUUhFNEQyb2Q0WEZ1S2NSQUdJcGJFeHVIbDl3MGJFVUFEbmZS0gGcAUFVX3lxTE9pZ0pfYjRlQVg0OGRISHRYY0tPRVc2LTdFblZiakhTODVjSThVa2N0VF9zWFJ5WXFRNXRQNVVNVkxDWUNua0xtSG40amhKUnIwaFVWUkpVV2tsWWFOc3o2aTd4bkhZcjNia3V3NlFWVkV0TkJNVVp4by1wXzM5bnRrdE1IT0dzbXh1MlNTeGVsYUFpanZSU0dyYS1LYg?oc=5",
+      "published": "2026-12-19T23:10:00+00:00",
+      "is_incident": false,
+      "is_closure": false,
+      "side": "iran",
+      "primary": false,
+      "sev": "C",
+      "sev_why": "参考情報。"
+    },
+    {
+      "kind": "statement",
+      "source": "報道",
       "title": "Will Trump's lifeline be cut off? Iran's push to close Hormuz is paying off - Israel Hayom",
       "title_ja": "Will Trump's lifeline be cut off? Iran's push to close Hormuz is paying off - Israel Hayom",
       "summarized": false,
       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPM21vMTFuaWljY2xaM3FkZHpJZkpNb1VxdDl6MGdkYTV5dHRlZTFVaFdOaVhQbXpHbGI0cGN4N0h6QUVBZkRGRGdpOGE5Yi1GbFI0ZEdJc2FnLVhLdUxCTUtzcXBpdlk0UEJVZ2N3Qms5c1NNSzBrOEpUVkUycnc3UGN5MmNmWC1XWWdaaWhWX1lDVjZtWlpqeEZKcnEzYnBpOWN4XzY3QUhFMXlVdkFGajJB?oc=5",
-      "published": "2026-12-19T20:42:23+00:00",
+      "published": "2026-12-19T20:52:05+00:00",
       "is_incident": false,
       "is_closure": true,
       "side": "usa",
@@ -623,23 +638,8 @@
       "is_closure": false,
       "sev": "B",
       "sev_why": "警報・報道。"
-    },
-    {
-      "kind": "statement",
-      "source": "報道",
-      "title": "Four Tankers Ablaze in Strait of Hormuz, Iran Says, Blaming Mines - EnergyNow",
-      "title_ja": "Four Tankers Ablaze in Strait of Hormuz, Iran Says, Blaming Mines - EnergyNow",
-      "summarized": false,
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOemZSeXRoNHpZdXNnTlVJWllGS2VIUkNaQkR3Wnp2N21yVnVncjZYSm9VaEJTOUw4NExQQlhjdkxpUV9YT2ZySmVkSXJtczYxRTlPWWo3M1pXaHVhMURNeUdGLVVURXdtTDJJS1d2QVlaNVZYZ1BuOXNwZFFBeFNXVDZuS0lWSjNWNmN5cGNVb1I5c21UZndoYw?oc=5",
-      "published": "2026-12-17T14:39:20+00:00",
-      "is_incident": true,
-      "is_closure": false,
-      "side": "iran",
-      "primary": false,
-      "sev": "A",
-      "sev_why": "船舶への実害。通航への影響が生じ得る。"
     }
   ],
-  "updated": "2026-12-19T21:36:25+00:00",
+  "updated": "2026-12-20T00:36:54+00:00",
   "rules_url": "https://github.com/satamainuser/hormuz/blob/main/collect.py"
 }
