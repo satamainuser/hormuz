@@ -16,10 +16,10 @@
   "tiles": {
     "ais_visible_cargo": 0,
     "advisories_7d": 25,
-    "incidents_30d": 8,
+    "incidents_30d": 7,
     "brent": {
       "price": 87.8,
-      "change_pct": 0.1
+      "change_pct": 0.0
     },
     "feeds_alive": "3/4"
   },
@@ -29,16 +29,16 @@
   "statements": {
     "iran": {
       "kind": "statement",
-      "source": "報道",
-      "title": "Iran says 4 tankers exploded in Strait of Hormuz amid maritime crackdown - Chosunbiz",
-      "title_ja": "Iran says 4 tankers exploded in Strait of Hormuz amid maritime crackdown - Chosunbiz",
+      "source": "Mehr",
+      "title": "Two more tankers explode in Strait of Hormuz",
+      "title_ja": "Two more tankers explode in Strait of Hormuz",
       "summarized": false,
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOLWZmVUliR1k1MlFFcHZoeUJiVk9KM0YtUElDVjhUa044R0I1NDhFU2VqelVvYWdxNmlvWHdGaXJ2bEFDN0tiTHpUT1cxcTBZUVdjYmVQQVlQUG5qS0xiM0JuTTJnUUhFNEQyb2Q0WEZ1S2NSQUdJcGJFeHVIbDl3MGJFVUFEbmZS0gGcAUFVX3lxTE9pZ0pfYjRlQVg0OGRISHRYY0tPRVc2LTdFblZiakhTODVjSThVa2N0VF9zWFJ5WXFRNXRQNVVNVkxDWUNua0xtSG40amhKUnIwaFVWUkpVV2tsWWFOc3o2aTd4bkhZcjNia3V3NlFWVkV0TkJNVVp4by1wXzM5bnRrdE1IT0dzbXh1MlNTeGVsYUFpanZSU0dyYS1LYg?oc=5",
-      "published": "2026-12-19T23:10:00+00:00",
+      "url": "https://en.mehrnews.com/news/250251/Two-more-tankers-explode-in-Strait-of-Hormuz",
+      "published": "2026-12-20T18:45:35+00:00",
       "is_incident": false,
       "is_closure": false,
       "side": "iran",
-      "primary": false,
+      "primary": true,
       "sev": "C",
       "sev_why": "参考情報。"
     },
@@ -59,6 +59,64 @@
     }
   },
   "feed": [
+    {
+      "kind": "statement",
+      "source": "Mehr",
+      "title": "Two more tankers explode in Strait of Hormuz",
+      "title_ja": "Two more tankers explode in Strait of Hormuz",
+      "summarized": false,
+      "url": "https://en.mehrnews.com/news/250251/Two-more-tankers-explode-in-Strait-of-Hormuz",
+      "published": "2026-12-20T18:45:35+00:00",
+      "is_incident": false,
+      "is_closure": false,
+      "side": "iran",
+      "primary": true,
+      "sev": "C",
+      "sev_why": "参考情報。"
+    },
+    {
+      "kind": "statement",
+      "source": "IRNA",
+      "title": "Two more oil tankers hit mines west of Strait of Hormuz: IRGC Navy",
+      "title_ja": "Two more oil tankers hit mines west of Strait of Hormuz: IRGC Navy",
+      "summarized": false,
+      "url": "https://en.irna.ir/news/86355492/Two-more-oil-tankers-hit-mines-west-of-Strait-of-Hormuz-IRGC",
+      "published": "2026-12-20T17:49:13+00:00",
+      "is_incident": true,
+      "is_closure": false,
+      "side": "iran",
+      "primary": true,
+      "sev": "A",
+      "sev_why": "船舶への実害。通航への影響が生じ得る。"
+    },
+    {
+      "kind": "statement",
+      "source": "報道",
+      "title": "Iran says 2 oil tankers hit sea mines in Strait of Hormuz - Anadolu Ajansı",
+      "title_ja": "Iran says 2 oil tankers hit sea mines in Strait of Hormuz - Anadolu Ajansı",
+      "summarized": false,
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNS1Uza0VNN1FscGJKd1R3U09TWnFNYUNEYmlqTGpBMm9GQ2xuSDhpdnI2WHpqU1p2WkZYeXdDTlZEV0pHZnBTMUdZdmhseEljSGw2RXRaSjh5UmVCdVRJY284VXRtekRpWTk2M2wtZEp6LTAwcDk1QkxVaXdCaTJhaW44QVNuSW1uN1FkSEJWOXNMWkNjdVpTaTAtM2I0SkZDNXdjTg?oc=5",
+      "published": "2026-12-20T17:20:17+00:00",
+      "is_incident": true,
+      "is_closure": false,
+      "side": "iran",
+      "primary": false,
+      "sev": "A",
+      "sev_why": "船舶への実害。通航への影響が生じ得る。"
+    },
+    {
+      "kind": "advisory",
+      "source": "報道",
+      "title": "Middle East oil pipeline expansions will reduce dependence on Strait of Hormuz in 2027 - CNBC",
+      "title_ja": "Middle East oil pipeline expansions will reduce dependence on Strait of Hormuz in 2027 - CNBC",
+      "summarized": false,
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPVmxUN3JOSnhVekFjWWdYUXJyYnNSaE1vQlFHaW92TFgwSVVZbFhqRktiZEZ3dnJTNEg2M1o2azREcjFYVHpFZlhuckR2SG1USVA4SkN0RE9ZM3NGT0JYZUhPaGpJbTR5RTU0eHNZNDhSRGc5ZUtvbXZXSDFBZHNmUDdkU25zRHFVeERWNTYyYTV4Q3N5NVlIWU5ZUERpTDVIMS1JVE1R?oc=5",
+      "published": "2026-12-20T12:33:47+00:00",
+      "is_incident": false,
+      "is_closure": false,
+      "sev": "B",
+      "sev_why": "警報・報道。"
+    },
     {
       "kind": "statement",
       "source": "State Dept",
@@ -118,21 +176,6 @@
       "primary": false,
       "sev": "B",
       "sev_why": "発言のみ。実際の通航状況とは別。"
-    },
-    {
-      "kind": "statement",
-      "source": "Mehr",
-      "title": "Two more tankers explode in Hormuz Strait: IRGC Navy",
-      "title_ja": "Two more tankers explode in Hormuz Strait: IRGC Navy",
-      "summarized": false,
-      "url": "https://en.mehrnews.com/news/250224/Two-other-tankers-explode-in-Hormuz-Strait-IRGC-Navy",
-      "published": "2026-12-19T17:00:58+00:00",
-      "is_incident": false,
-      "is_closure": false,
-      "side": "iran",
-      "primary": true,
-      "sev": "C",
-      "sev_why": "参考情報。"
     },
     {
       "kind": "advisory",
@@ -311,6 +354,19 @@
       "sev_why": "発言のみ。実際の通航状況とは別。"
     },
     {
+      "kind": "advisory",
+      "source": "報道",
+      "title": "How long can US hold out in Hormuz as Iran pushes back against blockade? - Al Jazeera",
+      "title_ja": "How long can US hold out in Hormuz as Iran pushes back against blockade? - Al Jazeera",
+      "summarized": false,
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPY2lwSXd6enpaTjVBTHYtNjJHcUtTQXo4TXViVEd0TTl0LUlDUndGUy1yZS1uMGFGam1NR2ZncEN4amtCTk9RZVhRMm10WkNZOVZ5NUE2a0FuMndFU1J6a2VpWVVNVnJqeWpWcldBazNXS3JFd25uRXIzZlRhQW5GWjdLd011RnNCa2U2cFF4TG1TN0NIN0xSMDdmbUtwZDY5MWQ5LTZHYkliUk96aXhoVS1OONIBuAFBVV95cUxQdVdwU0hOUzNUeEVxSnJyWU1UcmtpNnFEYXpjVTNLcjd5VWlMN01OOGt6ZGtNNFhjYnBobFVLSFJPUlg4WXhxZDNwbjhqSW91WkcyWU80YWZHS2VXVmgwWmdKdGNQZE1BaGVXUkRhNDF4TDFZTmh6NW5SWFFqbW84aHVMTkV2dF84TFNjWnNOTk9EWEhYdEYwRmlSeDFVUWg1OG9mcTIxQ2NOeTFDS05EdlprdUgybnhX?oc=5",
+      "published": "2026-12-18T10:38:27+00:00",
+      "is_incident": false,
+      "is_closure": true,
+      "sev": "S",
+      "sev_why": "閉鎖に言及した警報・報道。最優先。"
+    },
+    {
       "kind": "statement",
       "source": "報道",
       "title": "How long can US hold out in Hormuz as Iran pushes back against blockade? - Al Jazeera",
@@ -382,6 +438,21 @@
       "primary": false,
       "sev": "A",
       "sev_why": "船舶への実害。通航への影響が生じ得る。"
+    },
+    {
+      "kind": "statement",
+      "source": "報道",
+      "title": "Trump: Epstein Veto Override ‘Not Surprising,’ U.S. Has Hormuz Control - ClashReport",
+      "title_ja": "Trump: Epstein Veto Override ‘Not Surprising,’ U.S. Has Hormuz Control - ClashReport",
+      "summarized": false,
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNY2NQNk5NNHE0UHRTWUtkRFJaVUhuWVVvaFZSVnpHY0pCY2pHR2JLcy11ck1sdExIQlFSN0FOV0Y5NWV5ZWRpZTNQUE5GdlF4ZjBCYS1BUHBBQ0FpSEVNNGdFNUF1SExacFZJamc5aXlPWmpwTng3aExzcF9FQjdFbTcxTmVDMlNsbFdhQlhjQ1l1c084OURnOWpZeDlpXzY4V1BRczZsZVlLc2JCY2VwTU5aakdnVzVCTVUzeHhvRzhEYkYw?oc=5",
+      "published": "2026-12-18T09:20:00+00:00",
+      "is_incident": false,
+      "is_closure": false,
+      "side": "usa",
+      "primary": false,
+      "sev": "C",
+      "sev_why": "参考情報。"
     },
     {
       "kind": "statement",
@@ -561,79 +632,8 @@
       "primary": false,
       "sev": "A",
       "sev_why": "船舶への実害。通航への影響が生じ得る。"
-    },
-    {
-      "kind": "advisory",
-      "source": "報道",
-      "title": "What could Iran’s ‘new phase’ for the Strait of Hormuz look like? - Al Jazeera",
-      "title_ja": "What could Iran’s ‘new phase’ for the Strait of Hormuz look like? - Al Jazeera",
-      "summarized": false,
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQclBVTHIwRmt1amZpVlJoTTZ2R2x1UDNOU1JQUE9LWG9razhYQUVHUk55eklBTllYNFFpTHNNbEJRMjI3MmN4ZDlZZ0ttV3ZtTUhkM195OVhTSmFRUFdTMTBRTTVLM3pjR1RNU295SlV5dHNMd1Vvd2JpbUZEckxKZW44QWZMb3RRamt3QlZadWFSWWI2TWpqU21rYmQ2YU1iLUpLMFlSMUVmOWNHTkMtNGZn0gG3AUFVX3lxTE1NeEZ1NHVkb1lfLUJCX0gxTWtqOHVITld0amdvMTRpc3NleUNTQ3pCV1ZUNGF6Y2hkT0xXOFZLcHI3N1N3U1VmMFRVU3I1WU9HZEx2cjh5TDhFM1Y1Qk5RbjBKeGFpTl85VE1lVVNzVHlONHp0dXlEMXRxeW5JZ3FFXy1fcEJVTlBZSHk3Z1VwMC1YM0dxTThZVUhleGdxVU1pQVV1NEFZUmJRdE1kX1NIaU1EN2Uzbw?oc=5",
-      "published": "2026-12-17T15:58:02+00:00",
-      "is_incident": false,
-      "is_closure": false,
-      "sev": "B",
-      "sev_why": "警報・報道。"
-    },
-    {
-      "kind": "statement",
-      "source": "報道",
-      "title": "Iran says it downed US spy drone in Strait of Hormuz - Middle East Eye",
-      "title_ja": "Iran says it downed US spy drone in Strait of Hormuz - Middle East Eye",
-      "summarized": false,
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPWnBra3hZaFBtTkVsMkVzN0hWX0o2LVdjdk1kdFNZN01aY3E0TFo2MDlRSnRVbE1DRmxST2hoLWxBMXFxTjlndmJsWkJjaDgxa2htdE4wMmdtZGFYRU9HQ2N5MUVQMFc0MzZ1NHZMdE1ZcU9fMWpIYkdwT3FfZHVpR2dEdm5wZDQ5anRHOXBxZ2ZDZlBpVFNFckZ2OHdNbF94QklHVUZn?oc=5",
-      "published": "2026-12-17T12:02:00+00:00",
-      "is_incident": true,
-      "is_closure": false,
-      "side": "iran",
-      "primary": false,
-      "sev": "A",
-      "sev_why": "船舶への実害。通航への影響が生じ得る。"
-    },
-    {
-      "kind": "statement",
-      "source": "報道",
-      "title": "Tanker catches fire after striking naval mine in Strait of Hormuz, Iranian army says - Anadolu Ajansı",
-      "title_ja": "Tanker catches fire after striking naval mine in Strait of Hormuz, Iranian army says - Anadolu Ajansı",
-      "summarized": false,
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNSE5DOFV4cmYwYXpkZE5VdEU4NUpsZkF4NkgtQ2hfNUdnR051Mkl6VlFtR2FONzZjcTgtbEU4d0tMT1lQdlVEeXVjMzN1NGladHc4dW85bzRYdEhzN1FPV3ZNMnBENC1QVmJqdTQyZ0twUTByck5rNVFQRkpjWUdGT2EwV3RTeWt1ZWotWkJOSFZheUpRal8zQnRMTWVkWngxWFZHdWh3T3ZjSVNhYUI4MEdUY0szZ1hSd1NKU21zd3ZqalE?oc=5",
-      "published": "2026-12-17T10:48:19+00:00",
-      "is_incident": true,
-      "is_closure": false,
-      "side": "iran",
-      "primary": false,
-      "sev": "A",
-      "sev_why": "船舶への実害。通航への影響が生じ得る。"
-    },
-    {
-      "kind": "advisory",
-      "source": "報道",
-      "title": "Iran’s Revolutionary Guards Threaten Shipping in Strait of Hormuz as Domestic Crisis Deepens - Jerusalem Center for Security and Foreign Affairs",
-      "title_ja": "Iran’s Revolutionary Guards Threaten Shipping in Strait of Hormuz as Domestic Crisis Deepens - Jerusalem Center for Security and Foreign Affairs",
-      "summarized": false,
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOTnlsN2diODFlVEZkWWQ5T05scWMtYjNZZTdpRHctaUg5b1BhdXJIOEgybmVCazg0emVyeGdGamV3ai1IQlZlLW5GX0N4dkh6OWRYVUdaeWlpLTJnT0cydlc3VlZUOTR2NUw3b2dlZ25kakhCZnFLazRTWGRwM1hfZzFFM2E4amV4MEpSZGlXTm1QcTVTdHhPZGZ0QzRuYWJ3Q1RPTDRKcnQ0SjBoa2c?oc=5",
-      "published": "2026-12-17T09:46:42+00:00",
-      "is_incident": false,
-      "is_closure": false,
-      "sev": "B",
-      "sev_why": "警報・報道。"
-    },
-    {
-      "kind": "statement",
-      "source": "報道",
-      "title": "Trump's Navy Nightmare; Iran Reveals Warship-Hunting Hormuz Missiles With 300-km Strike Range - The Times of India",
-      "title_ja": "Trump's Navy Nightmare; Iran Reveals Warship-Hunting Hormuz Missiles With 300-km Strike Range - The Times of India",
-      "summarized": false,
-      "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPcngwT2Y3aXJhN25tQ1pqRTJoRXNpN2hnNk52WDZDS2hsd2RPRGJZWlBCWVBQRzRDYjlmYmFReWdxRWhmQ0hvT0FWeWhlcXlCRHo0WXFUYlhBUVRhcGpzYmRhVXlDbWZXSVJ6bFlOYWJ5YklBam9hWVFvTk1yNmhJWDhPalFEN1pWUTZKQUhwOTF0dFJiV21jSi01MmVJM0NSUjQtdzd2OWJURmN3SDFObWhDQlRIeGo5Y3JvNDczVFBYT01VbFc0c1FyanVBUDZRTWgzM1lBNk0wSEpCOU8yNzBETng2OHdzcmRxVThfZEVwQWpXQmdkbi1TRzhScGQ2WWfSAYcCQVVfeXFMTXBuRmtaOS1DMTRkME9SVk1Jajk2SGUyTVdiRGcwSno4UksyQ0ZsYWRWUDBseXBVQ0dPQUo4T3NPTUxnVmxFQ0ZIcHNFWlBLd0NQb0JBZmxRaWpQZTlFbDNHSnp5djVKYlNzVEdPOGJVZ2ZGYi1vWXJOOXZxbUF4MXVnS1AteS11WG9GSDdVU0VIcnVyb3hMVnJIM1doYmJwOHRVUWttMWxPN3lSOTI5MkRwdXlxbFFfWEw3OTN0Ml9zX21KdDZrM1dWN041SFBlN2R5MDMxY2NDdHJuRm83eThUUlhtMUl1dk9QV0JJcDVzWXhDblA4Y3A1T00wOVRjb2tuRndENUk?oc=5",
-      "published": "2026-12-17T06:15:00+00:00",
-      "is_incident": true,
-      "is_closure": false,
-      "side": "usa",
-      "primary": false,
-      "sev": "A",
-      "sev_why": "船舶への実害。通航への影響が生じ得る。"
     }
   ],
-  "updated": "2026-12-20T17:10:42+00:00",
+  "updated": "2026-12-20T20:38:49+00:00",
   "rules_url": "https://github.com/satamainuser/hormuz/blob/main/collect.py"
 }
