@@ -18,14 +18,14 @@
     "advisories_7d": 25,
     "incidents_30d": 7,
     "brent": {
-      "price": 87.8,
-      "change_pct": 0.0
+      "price": 88.35,
+      "change_pct": 0.63
     },
     "feeds_alive": "3/4"
   },
-  "closure_talk_90d": 5,
+  "closure_talk_90d": 6,
   "days_since_change": 0,
-  "days_logged": 160,
+  "days_logged": 161,
   "statements": {
     "iran": {
       "kind": "statement",
@@ -44,21 +44,36 @@
     },
     "usa": {
       "kind": "statement",
-      "source": "State Dept",
-      "title": "Secretary of State Marco Rubio On Fox News Channel’s My View with Lara Trump",
-      "title_ja": "ラーラ・トランプとの番組「マイ・ビュー」でフォックス・ニュース・チャンネルに出演するマルコ・ルビオ国務長官",
+      "source": "報道",
+      "title": "Rubio says Strait of Hormuz '80% restored', credits Trump and US military - Gulf News",
+      "title_ja": "Rubio says Strait of Hormuz '80% restored', credits Trump and US military - Gulf News",
       "summarized": false,
-      "url": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/secretary-of-state-marco-rubio-on-fox-news-channels-my-view-with-lara-trump-2/",
-      "published": "2026-12-20T04:14:40+00:00",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxONGRidW1ISm54X1JndGNFc2t5NlpObGFPeWdLTHpIYjlnamhMd1M5a2c2dXp6N3Z5cmRQeWZCUUlCZmFiWjRYWjZFUl9CLUFLNXBnczlNZzNkX1VIU1pNRWFQUWNiNWdUNncwc3FjVHhLUmdicnpnSnBBNGl0eV9OMm92a1lUUl82OXFVbUE4RWhtamh1bFdlVnNZLTFJNGNFRkNjSzNjcm01dmM3WW5vUVBkRdIBxgFBVV95cUxOZTZ5UVBEUUtLT241ZU1aVmdLeDBjUklWVjM3Z0tiNE1RMTFPZmd6MmFsRGRLVUF2Wmd6akhqbnpUdDRZVFNWajlDdDgyLTNPYlcwNkxnZXNaZHRfX0tISlFoeTE1ZHFSQUhBVUV4UXlULVZTcWtEaW82Z3JBcDA2dm5DY3ZRMTlFOFZSTjhDSG5vcWhsY09jSlJyRmN4MV9sZ1RwZDFpdnpSVUhjMmdjMC1KSzdkQ21FM2todFNFNm5rb2NiaEE?oc=5",
+      "published": "2026-12-20T22:09:00+00:00",
       "is_incident": false,
       "is_closure": false,
       "side": "usa",
-      "primary": true,
+      "primary": false,
       "sev": "C",
       "sev_why": "参考情報。"
     }
   },
   "feed": [
+    {
+      "kind": "statement",
+      "source": "報道",
+      "title": "Rubio says Strait of Hormuz '80% restored', credits Trump and US military - Gulf News",
+      "title_ja": "Rubio says Strait of Hormuz '80% restored', credits Trump and US military - Gulf News",
+      "summarized": false,
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxONGRidW1ISm54X1JndGNFc2t5NlpObGFPeWdLTHpIYjlnamhMd1M5a2c2dXp6N3Z5cmRQeWZCUUlCZmFiWjRYWjZFUl9CLUFLNXBnczlNZzNkX1VIU1pNRWFQUWNiNWdUNncwc3FjVHhLUmdicnpnSnBBNGl0eV9OMm92a1lUUl82OXFVbUE4RWhtamh1bFdlVnNZLTFJNGNFRkNjSzNjcm01dmM3WW5vUVBkRdIBxgFBVV95cUxOZTZ5UVBEUUtLT241ZU1aVmdLeDBjUklWVjM3Z0tiNE1RMTFPZmd6MmFsRGRLVUF2Wmd6akhqbnpUdDRZVFNWajlDdDgyLTNPYlcwNkxnZXNaZHRfX0tISlFoeTE1ZHFSQUhBVUV4UXlULVZTcWtEaW82Z3JBcDA2dm5DY3ZRMTlFOFZSTjhDSG5vcWhsY09jSlJyRmN4MV9sZ1RwZDFpdnpSVUhjMmdjMC1KSzdkQ21FM2todFNFNm5rb2NiaEE?oc=5",
+      "published": "2026-12-20T22:09:00+00:00",
+      "is_incident": false,
+      "is_closure": false,
+      "side": "usa",
+      "primary": false,
+      "sev": "C",
+      "sev_why": "参考情報。"
+    },
     {
       "kind": "statement",
       "source": "Mehr",
@@ -116,6 +131,21 @@
       "is_closure": false,
       "sev": "B",
       "sev_why": "警報・報道。"
+    },
+    {
+      "kind": "statement",
+      "source": "報道",
+      "title": "Marco Rubio Says U.S. No Closer to Ending Iran War, Hormuz at 80% - ClashReport",
+      "title_ja": "Marco Rubio Says U.S. No Closer to Ending Iran War, Hormuz at 80% - ClashReport",
+      "summarized": false,
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNT2w4SWZOZklxb0w3bjFIaFJES1BBTGgzY0pCZ2N4RFhYWUtyWmNlNG05dkRVUmZublM1THh1QjhPMG9NVV8wT05yWHJkU2ZteVBWckhoSERINUZGVXhRaDlVdTNuNkVQTW1VYl9RaUlEc2tadnNsU2dXbVZWa21GN0hrQVN1N3dob21ydE9QRHptV3JhdmR5cFg0RnpaSFRwYW5FRnh3bDdYZGxJMEVSN2lrVWplTmE3SGFvZQ?oc=5",
+      "published": "2026-12-20T07:26:00+00:00",
+      "is_incident": false,
+      "is_closure": true,
+      "side": "usa",
+      "primary": false,
+      "sev": "B",
+      "sev_why": "発言のみ。実際の通航状況とは別。"
     },
     {
       "kind": "statement",
@@ -339,6 +369,19 @@
       "sev_why": "参考情報。"
     },
     {
+      "kind": "advisory",
+      "source": "報道",
+      "title": "Iran Strikes Eight Vessels in Strait of Hormuz - Democracy Now!",
+      "title_ja": "Iran Strikes Eight Vessels in Strait of Hormuz - Democracy Now!",
+      "summarized": false,
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPcU1vaDdZaFBYRk5tU3p3YUgwLWlRcDRHZDBnUkVlUE43RWlpVV9CQzNjNUtRdkZrTDNfREtkX1g1eFJUT0dtVXFhYmZSWktoWF9QUldRcUoyQlh0d2dGUWJmbHlOUzRwRGZmMy1CSnQza2JUXzFDNWJUbmp6bHJNVkhJSFVQTlp1djc3NFptUFMxX2JDWlRWUy1hbmE?oc=5",
+      "published": "2026-12-18T15:35:40+00:00",
+      "is_incident": true,
+      "is_closure": false,
+      "sev": "A",
+      "sev_why": "船舶への実害。通航への影響が生じ得る。"
+    },
+    {
       "kind": "statement",
       "source": "報道",
       "title": "Trump backs off fee threat for Hormuz as blockade resume, says Gulf countries will invest - WGME",
@@ -515,19 +558,6 @@
     {
       "kind": "advisory",
       "source": "報道",
-      "title": "There is a useful precedent for opening Hormuz - Brookings",
-      "title_ja": "There is a useful precedent for opening Hormuz - Brookings",
-      "summarized": false,
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPR1R6WGhjVmw2aGMyQ096UjJuUHlJdzdndjdOTzRReUk3dXpHYk8yRnptdEhYbXROcnE3UzlzWnpyX1A0S3gzdVVVWFZndG9aQWpwcWtjWEpOUFZTUlNubEFkYnJzVnhaRXlNME5WeHcwT3JPclJ1amZaZXF0LTZfZWdyRzhoSDJ0V2c?oc=5",
-      "published": "2026-12-17T20:49:37+00:00",
-      "is_incident": false,
-      "is_closure": false,
-      "sev": "B",
-      "sev_why": "警報・報道。"
-    },
-    {
-      "kind": "advisory",
-      "source": "報道",
       "title": "Opening the Strait of Hormuz is not enough - Brookings",
       "title_ja": "Opening the Strait of Hormuz is not enough - Brookings",
       "summarized": false,
@@ -604,36 +634,8 @@
       "is_closure": false,
       "sev": "B",
       "sev_why": "警報・報道。"
-    },
-    {
-      "kind": "advisory",
-      "source": "報道",
-      "title": "Iran hits record eight oil tankers in the Strait of Hormuz as part of 'new phase of management' - New York Post",
-      "title_ja": "Iran hits record eight oil tankers in the Strait of Hormuz as part of 'new phase of management' - New York Post",
-      "summarized": false,
-      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNVHZ6M3NveUlTVm5vVVZMc1JqLS1ZdTdLVzNyeVRDOUpDLXlGWWsxNFdFWjcwQmF1NFU1dDc4OUFaRjVDYnVFRWthUmJWbXgtMU1zNHNUYVV3YURCLU1ORXdNSUJXZEZXek9yLUthRkloejF4eVgwRDljelVKdURGTlF6dnJERVZHZ1QyaXl1MEFWTU1tOWFnMGZPVjBmM3ExTzlXZWJZMW5fRXdDcncwYndSeFJ4Tml2XzFUTmpFd3NNN2JTemZDZzM2cTFESXkx?oc=5",
-      "published": "2026-12-17T20:14:00+00:00",
-      "is_incident": false,
-      "is_closure": false,
-      "sev": "B",
-      "sev_why": "警報・報道。"
-    },
-    {
-      "kind": "statement",
-      "source": "報道",
-      "title": "Iran says 2 oil tankers explode, catch fire east of Hormuz - NewsCord",
-      "title_ja": "Iran says 2 oil tankers explode, catch fire east of Hormuz - NewsCord",
-      "summarized": false,
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1fbGR0T1ctSWpieVJDc2ZDcENqOElRaTZKcU5KVm5xUExfYVNQa1N0Nm5DOW5FY3VWcFN4UjRMREl1c0c3cEdqN3VuSFpCS2lYOE5EYlZtOEF2bG9zRlNKYTdCeGhlakg5dGdGaTF0Y1E1eXQ4WnlDTFA4YTl5X0k?oc=5",
-      "published": "2026-12-17T16:48:00+00:00",
-      "is_incident": true,
-      "is_closure": false,
-      "side": "iran",
-      "primary": false,
-      "sev": "A",
-      "sev_why": "船舶への実害。通航への影響が生じ得る。"
     }
   ],
-  "updated": "2026-12-20T20:38:49+00:00",
+  "updated": "2026-12-21T00:17:44+00:00",
   "rules_url": "https://github.com/satamainuser/hormuz/blob/main/collect.py"
 }
