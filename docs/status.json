@@ -16,25 +16,25 @@
   "tiles": {
     "ais_visible_cargo": 0,
     "advisories_7d": 25,
-    "incidents_30d": 7,
+    "incidents_30d": 9,
     "brent": {
-      "price": 90.94,
-      "change_pct": 2.65
+      "price": 91.33,
+      "change_pct": -0.01
     },
     "feeds_alive": "3/4"
   },
-  "closure_talk_90d": 9,
+  "closure_talk_90d": 8,
   "days_since_change": 0,
   "days_logged": 162,
   "statements": {
     "iran": {
       "kind": "statement",
       "source": "報道",
-      "title": "Oman, Pakistan push diplomacy to ease Iran tensions, restore Hormuz shipping - TRT World",
-      "title_ja": "Oman, Pakistan push diplomacy to ease Iran tensions, restore Hormuz shipping - TRT World",
+      "title": "UN reports 'clear progress' in talks with Iran on Strait of Hormuz mechanism - The Express Tribune",
+      "title_ja": "UN reports 'clear progress' in talks with Iran on Strait of Hormuz mechanism - The Express Tribune",
       "summarized": false,
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5kd25uZGI1eWZZYUoyVURkSjdVUG5GNFZYOHJBNzUzamd5aF9uMERnSjQyVFFULW9FYzNYdFNTbFU2emx2c3pDd1ZUNTV2ZzFLVW40WVM4OEo?oc=5",
-      "published": "2026-12-22T17:09:17+00:00",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQME5Hc2twRi0wd25YUVJkMXJTM2g0Yk9fanhwa0h1eFdsdUhXcXRENU1Oa0pJZDFNemRqcTJsVzFPTDlJOHdpTWFNMXRiaE9GemhUY0VFUmotVDd2NVlUZlBHRWFFVE96NUJ2Mno3SUxXcldBRGV6T2lUSEZNWUNvWFlvMExMZjBDOWw5dHhEbU9tUkFZclNFUFlPLVRWSDdhdnpkNExvZkdLbFcyVnc?oc=5",
+      "published": "2026-12-22T20:33:31+00:00",
       "is_incident": false,
       "is_closure": false,
       "side": "iran",
@@ -59,6 +59,36 @@
     }
   },
   "feed": [
+    {
+      "kind": "statement",
+      "source": "報道",
+      "title": "UN reports 'clear progress' in talks with Iran on Strait of Hormuz mechanism - The Express Tribune",
+      "title_ja": "UN reports 'clear progress' in talks with Iran on Strait of Hormuz mechanism - The Express Tribune",
+      "summarized": false,
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQME5Hc2twRi0wd25YUVJkMXJTM2g0Yk9fanhwa0h1eFdsdUhXcXRENU1Oa0pJZDFNemRqcTJsVzFPTDlJOHdpTWFNMXRiaE9GemhUY0VFUmotVDd2NVlUZlBHRWFFVE96NUJ2Mno3SUxXcldBRGV6T2lUSEZNWUNvWFlvMExMZjBDOWw5dHhEbU9tUkFZclNFUFlPLVRWSDdhdnpkNExvZkdLbFcyVnc?oc=5",
+      "published": "2026-12-22T20:33:31+00:00",
+      "is_incident": false,
+      "is_closure": false,
+      "side": "iran",
+      "primary": false,
+      "sev": "C",
+      "sev_why": "参考情報。"
+    },
+    {
+      "kind": "statement",
+      "source": "報道",
+      "title": "Iran reports explosions on four oil tankers near Hormuz - Latest news from Azerbaijan",
+      "title_ja": "Iran reports explosions on four oil tankers near Hormuz - Latest news from Azerbaijan",
+      "summarized": false,
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNVHl2SVQ1cEt0UVJyX09UVEFnZ3hKd091ZUlDTmpXQTVhUllTanV4d3ZvRFVCVk56LXlxS3FGSlFqNXdMclVBSEVSYlpiVWNTVFp3NEgzZURpbU5wTThvZGpfSlRSZ1g4NjJzZWxyYXV3a2xCLWhsOVJBOGt1M1lJQVJ3?oc=5",
+      "published": "2026-12-22T18:23:25+00:00",
+      "is_incident": true,
+      "is_closure": false,
+      "side": "iran",
+      "primary": false,
+      "sev": "A",
+      "sev_why": "船舶への実害。通航への影響が生じ得る。"
+    },
     {
       "kind": "statement",
       "source": "報道",
@@ -211,21 +241,6 @@
     },
     {
       "kind": "statement",
-      "source": "報道",
-      "title": "Iran says it shot down second US drone near Strait of Hormuz - The Express Tribune",
-      "title_ja": "Iran says it shot down second US drone near Strait of Hormuz - The Express Tribune",
-      "summarized": false,
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQNTQyX0QtUkV5T19rWGZfa29IQTdSTF9RbGpaX2o5akQ5Umd1a0pVUkl2MDdlVldnaFhiZzRPalFOMEF5eDR2WWxCb0JqRnp2TlNZM1psLVRrSG1RNi1EN2hRWlBxQXd0SFl5TkE5d3pQWEFpTXJGbHk0YXg3MnBoQTI3T0ZLZ25jaWdjTHpLNUdHR1dnbzY3X1BDMFZwUE1Ta0IwbF8yQllKaVRDZWhOMGpQYm13VnczOGc?oc=5",
-      "published": "2026-12-21T19:51:08+00:00",
-      "is_incident": true,
-      "is_closure": false,
-      "side": "iran",
-      "primary": false,
-      "sev": "A",
-      "sev_why": "船舶への実害。通航への影響が生じ得る。"
-    },
-    {
-      "kind": "statement",
       "source": "Mehr",
       "title": "Iran Army shoots down second US drone on Monday",
       "title_ja": "Iran Army shoots down second US drone on Monday",
@@ -242,6 +257,21 @@
     {
       "kind": "statement",
       "source": "報道",
+      "title": "Iran hits back at Trump’s threat to make Hormuz US territory - New Age BD",
+      "title_ja": "Iran hits back at Trump’s threat to make Hormuz US territory - New Age BD",
+      "summarized": false,
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE02dHI0ZkpoQXdBVUVnOTd1Z1FBSFlSOWY4MU54cEJvNm1PY3ppYkhGeEgtTXRFbE9vdWk2TzRKRVQ1ZXFwZDZYQ1JONUpiS3FsMlFJSHM3cE5NMllYMlQwOE9mcGp0akFHZjkzZVd0RzFnYkFKdUlYTnF3?oc=5",
+      "published": "2026-12-21T18:00:00+00:00",
+      "is_incident": false,
+      "is_closure": false,
+      "side": "iran",
+      "primary": false,
+      "sev": "C",
+      "sev_why": "参考情報。"
+    },
+    {
+      "kind": "statement",
+      "source": "報道",
       "title": "Donald Trump’s Iran War Faces a New Reality as Marco Rubio Shares Hormuz Update - NewsBreak: Local News & Alerts",
       "title_ja": "Donald Trump’s Iran War Faces a New Reality as Marco Rubio Shares Hormuz Update - NewsBreak: Local News & Alerts",
       "summarized": false,
@@ -253,6 +283,19 @@
       "primary": false,
       "sev": "C",
       "sev_why": "参考情報。"
+    },
+    {
+      "kind": "advisory",
+      "source": "報道",
+      "title": "US targets mine-laying vessels in the Strait of Hormuz amid blockade disrupting global oil markets - ABC News - Breaking News, Latest News and Videos",
+      "title_ja": "米国、ホルムズ海峡での機雷敷設船を標的に　石油市場を混乱させるブロケード",
+      "summarized": false,
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOMzRPSjlIQTd4QndKdm9CUHk1ZWxIaktfOERjc1A3VHpYMHV0Z1Zkd3dGNURqMFJFR3l4LXo3OU5scG96QXhMd0F5TGthdlVzbmg0QVVHbnktU096TkFWUnc5QU9UV0xvTk1jbDY3eGFJaWZXN19UOEJvbTF6eFdFcW13cWxwdWRDVzU1OEl6c2ctT3ltYVJZN0d1a3hvQdIBowFBVV95cUxPUktnalZhVFFxNkhBTHFVS0tOSVBzVE5rZWFhcHhQUVk5dnlocFVZQWdNeHlNQ2pwY0ctTHp6dkQ1WFh1djJsUkQxZ3RZR3NkbVVJOWNCNTFqdFl5eUpMc044SVlwQVMyeldla2VYZ2FxVG5ud1RvTVlKNVc1d0FMNjZSemNubmdydW5BRE1peGVjdmJNSFF5QVZ2OGtNMTVHY09B?oc=5",
+      "published": "2026-12-21T17:20:24+00:00",
+      "is_incident": true,
+      "is_closure": true,
+      "sev": "S",
+      "sev_why": "閉鎖に言及した警報・報道。最優先。"
     },
     {
       "kind": "statement",
@@ -275,7 +318,7 @@
       "title": "Iran says it downed US drone in western Strait of Hormuz - Anadolu Ajansı",
       "title_ja": "Iran says it downed US drone in western Strait of Hormuz - Anadolu Ajansı",
       "summarized": false,
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNSEh0X3JxUzZPa0dJOFJYVUZGTGZJaFZKQ20ycXNTS3FwSkV5czdkVkk0UGkwUFRHUlRSUDJLRmRqRXppYjA2dmpNc2NibHVXZmZHRUZuZThnNTROem9yanQxN1hVV3l2ekR6aENZMWQ2a3lZbVJTbGFHcmVIc0lvWWtfcERGeWhnLU1zVXYwR3h4b1FPY0dxdXJ6cC1xZFpXODc4?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxORldKQzJCcU9hT1NReGZ6VXNzcmp3NTQ2X0xiWkdRYXBSM0Z1Q0wtRGg1QXBzN25jVUd4YWJjWU52d3hPeU03Tnc3ZjU4T1BTeHcyZkZlQ1VUTUZRMGE5YUJPemk3a3ZYWklnY3BtR0o4Y3QzQnl3b2RYU0U5TmpLbUU4SHFNbk4wZ2o0azVkNzZWalRKREVTSFdBMXBOUQ?oc=5",
       "published": "2026-12-21T14:27:54+00:00",
       "is_incident": true,
       "is_closure": false,
@@ -324,21 +367,6 @@
       "is_closure": false,
       "side": "iran",
       "primary": true,
-      "sev": "A",
-      "sev_why": "船舶への実害。通航への影響が生じ得る。"
-    },
-    {
-      "kind": "statement",
-      "source": "報道",
-      "title": "Tehran proposes reopening Strait of Hormuz as Trump weighs military strikes - وكالة سوا الإخبارية",
-      "title_ja": "Tehran proposes reopening Strait of Hormuz as Trump weighs military strikes - وكالة سوا الإخبارية",
-      "summarized": false,
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPSUhJcXdiOUw0NENVeEo1dm9ZYTB1dmJMRExqdnFQY2stTHEzdUxHTU1wTXhIZ183ZzF5NGRmVEVDM1ZKR1NQUTd5aUdtSV9UaWU0VUFSUVFUMWtzUlBrYUdDMGFKT1lES0I3NkVhS1VhVDdiYWxwLWZnVXhvbkxSUlktWUlDcVJjQkEtelFtR0FkZTl1M2hXN29BUU1rT19ubmo3QTJuVVdTQ0FQbWZ5MnRyRTZGQUgybmNaMHZ3UWI?oc=5",
-      "published": "2026-12-21T12:48:06+00:00",
-      "is_incident": true,
-      "is_closure": false,
-      "side": "iran",
-      "primary": false,
       "sev": "A",
       "sev_why": "船舶への実害。通航への影響が生じ得る。"
     },
@@ -515,21 +543,6 @@
       "sev_why": "発言のみ。実際の通航状況とは別。"
     },
     {
-      "kind": "statement",
-      "source": "報道",
-      "title": "2 more oil tankers rocked by explosions in eastern Strait of Hormuz: Iran - Anadolu Ajansı",
-      "title_ja": "2 more oil tankers rocked by explosions in eastern Strait of Hormuz: Iran - Anadolu Ajansı",
-      "summarized": false,
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPaDktVkdDS3VWOHJ5aWdhWERMQzhpWS1tVHNsdDBfU2p0WmVRUVVvWGJrUnk4TlBhY0VQeWlsMWVnbnJUckFYR3h5anJvMHdNaTliYkx5Y19pUDBESWtQdHJvc3ZFWWE5RVIwMlRmWGFIZkFGVy1yX3ZZUzFhM1F3Z28yRXlBRzlIekpEWERnYlZVVEd2ZjFqblMtYWsxX285NjRtdFZxZDV4SVVrLTdRdG1jUzRTYTl4?oc=5",
-      "published": "2026-12-19T17:15:32+00:00",
-      "is_incident": true,
-      "is_closure": false,
-      "side": "iran",
-      "primary": false,
-      "sev": "A",
-      "sev_why": "船舶への実害。通航への影響が生じ得る。"
-    },
-    {
       "kind": "advisory",
       "source": "報道",
       "title": "Iran widens maritime war beyond Strait of Hormuz, targeting ships at anchor - New York Post",
@@ -541,6 +554,19 @@
       "is_closure": false,
       "sev": "B",
       "sev_why": "警報・報道。"
+    },
+    {
+      "kind": "advisory",
+      "source": "報道",
+      "title": "Iran temporarily closes Strait of Hormuz to maritime traffic over severe weather - Anadolu Ajansı",
+      "title_ja": "Iran temporarily closes Strait of Hormuz to maritime traffic over severe weather - Anadolu Ajansı",
+      "summarized": false,
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQY0xob0dpTEY4NjdwMTZ4b011NENzVHJJRTh5VmpfVWIzcHlqZUtBSHBWRkt2bTA1Rl9IQk92emlYcFVBaGFZWjNJb2Uybk9Tc2g1Q2F2NlE1WW5LMC1xNnVlUDUyV0dDYXhCMmFSOWRXT2duY2xhNmJWSGUzYUlOX2I3V1I1Wk9lS3hidDFhLVpnWllxVEYtTVF3NTZOQVMwOUJrcFB6WHFZeXV6WGpycjhYR1AyQ0hZNzNnbzJR?oc=5",
+      "published": "2026-12-19T13:50:31+00:00",
+      "is_incident": false,
+      "is_closure": true,
+      "sev": "S",
+      "sev_why": "閉鎖に言及した警報・報道。最優先。"
     },
     {
       "kind": "statement",
@@ -578,7 +604,7 @@
       "title": "Iran expands attacks beyond the Strait of Hormuz, threatening to choke oil supplies - CNN",
       "title_ja": "Iran expands attacks beyond the Strait of Hormuz, threatening to choke oil supplies - CNN",
       "summarized": false,
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQQlBBYUJsUlpZRVAxZDlfa1NCa0JnSnFnajdQaTE5T2pzNC0xQUFrSWhVNHVoRWZGMlVQUXhqNENmY0VlUWF6XzZUWjhtUDhKUE1XX1U0bDUwNDhOU1F0RVpoWFMwLXF1eFRIXzktXzVHak5NbmlNdWNCMHk3eFZFekFGNVkwUVBRZGNrdUdXcmpmX21MM2NUWkgxbw?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPbmNNdEJmV1VhTzFBTjNhSS1GOVdCcmdiV0V6OTF1S3ZFZUE1UWw0ZGs1Ulk2dWxzOGp3Zi10X3ZLNzhoMzNDTTZLdXBXamV3UWVXcldxQW9ESl9TSUxMOUp3eWtFaTIxTmR5UmJjMmhQWEpRRzFBY1ZDejh4MG93X2ZtVFVva0drY0wzU3dxMnJNVUhDWnc?oc=5",
       "published": "2026-12-19T05:01:21+00:00",
       "is_incident": true,
       "is_closure": false,
@@ -612,38 +638,8 @@
       "is_closure": false,
       "sev": "B",
       "sev_why": "警報・報道。"
-    },
-    {
-      "kind": "statement",
-      "source": "報道",
-      "title": "Trump backs off fee threat for Hormuz as blockade resume, says Gulf countries will invest - WGME",
-      "title_ja": "Trump backs off fee threat for Hormuz as blockade resume, says Gulf countries will invest - WGME",
-      "summarized": false,
-      "url": "https://news.google.com/rss/articles/CBMi7AJBVV95cUxPQVdTQjNfQWo5LXNWTWVBZ19ZOW5PdDlkQ2dVUFZ2dnU0ZWM4TC1NWUhkT2FOVEx6MEJfX0o1UC1UdlI2RXBQMHFYU3FoYlJLekJkWmpSOFMtUGo5Y0NYRFVvaG9MTTJldHp1MExRMXFNZnFPZ3JSNUFlVm1FX1JhTUVUOVRRbGdtMXg0ZGdMTnJJMzJiX2RXWDVZbWNDcVVaMFhodHdzMTBmeEJDWF9GZUItR0pCOHV3Zmk4U0FqU0h5YWpTVm9xcXpOeHJnMTR4Y3V1MEl3cTFwczUzcG5abzVic2hxUHQtZHBrNVBUTkd0WmRaOWxVM3lwZVJKSTZMUEQwSDlsd1o1TTNvd0ZpMnFBbW9MOHlickVHRnlTU01HZ0oxWlN0NG03ajZnNHVaYlpOc2FYc1pES0drLVl6WUdHNDFkLTdiM29rcVBjajBtanJmejF5S2JLSkY2ZzBPRjRNTGJFQjE3N0Fy?oc=5",
-      "published": "2026-12-18T14:34:12+00:00",
-      "is_incident": false,
-      "is_closure": true,
-      "side": "usa",
-      "primary": false,
-      "sev": "B",
-      "sev_why": "発言のみ。実際の通航状況とは別。"
-    },
-    {
-      "kind": "statement",
-      "source": "報道",
-      "title": "How long can US hold out in Hormuz as Iran pushes back against blockade? - Al Jazeera",
-      "title_ja": "How long can US hold out in Hormuz as Iran pushes back against blockade? - Al Jazeera",
-      "summarized": false,
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPY2lwSXd6enpaTjVBTHYtNjJHcUtTQXo4TXViVEd0TTl0LUlDUndGUy1yZS1uMGFGam1NR2ZncEN4amtCTk9RZVhRMm10WkNZOVZ5NUE2a0FuMndFU1J6a2VpWVVNVnJqeWpWcldBazNXS3JFd25uRXIzZlRhQW5GWjdLd011RnNCa2U2cFF4TG1TN0NIN0xSMDdmbUtwZDY5MWQ5LTZHYkliUk96aXhoVS1OONIBuAFBVV95cUxQdVdwU0hOUzNUeEVxSnJyWU1UcmtpNnFEYXpjVTNLcjd5VWlMN01OOGt6ZGtNNFhjYnBobFVLSFJPUlg4WXhxZDNwbjhqSW91WkcyWU80YWZHS2VXVmgwWmdKdGNQZE1BaGVXUkRhNDF4TDFZTmh6NW5SWFFqbW84aHVMTkV2dF84TFNjWnNOTk9EWEhYdEYwRmlSeDFVUWg1OG9mcTIxQ2NOeTFDS05EdlprdUgybnhX?oc=5",
-      "published": "2026-12-18T10:38:27+00:00",
-      "is_incident": false,
-      "is_closure": true,
-      "side": "usa",
-      "primary": false,
-      "sev": "B",
-      "sev_why": "発言のみ。実際の通航状況とは別。"
     }
   ],
-  "updated": "2026-12-22T18:09:13+00:00",
+  "updated": "2026-12-22T23:27:48+00:00",
   "rules_url": "https://github.com/satamainuser/hormuz/blob/main/collect.py"
 }
