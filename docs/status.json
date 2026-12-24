@@ -18,14 +18,14 @@
     "advisories_7d": 25,
     "incidents_30d": 8,
     "brent": {
-      "price": 88.33,
-      "change_pct": -0.14
+      "price": 88.18,
+      "change_pct": -0.31
     },
     "feeds_alive": "3/4"
   },
   "closure_talk_90d": 7,
   "days_since_change": 0,
-  "days_logged": 163,
+  "days_logged": 164,
   "statements": {
     "iran": {
       "kind": "statement",
@@ -45,11 +45,11 @@
     "usa": {
       "kind": "statement",
       "source": "報道",
-      "title": "US President Trump says more oil is being exported through the Strait of Hormuz than before the war - Newsquawk",
-      "title_ja": "US President Trump says more oil is being exported through the Strait of Hormuz than before the war - Newsquawk",
+      "title": "Trump: More oil is being shipped through the Hormuz Strait than before the war - Forex Factory",
+      "title_ja": "Trump: More oil is being shipped through the Hormuz Strait than before the war - Forex Factory",
       "summarized": false,
-      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNQWVxLWhMcDFMTWhBUVg5OEZRQWFiZ08yVnAzRzFNYnMwM2xnOTdSN0piY2hQNHBjbUhSdXhQT0pUYlRqZUlkWkpZcU1YNXIwSUk5RDNsRWpySVlCTmcwRmc5SGpTdE81eHpydkw0UXdpRUZ5T0d5dVN5WGtmY0lncnNRMnM0dDZDbno3cHlxMUQtOExHaHR3QklHYXJwWkVQSVBSek9rdG9DY2ttaC0wSWtRVWEwUXZvV3lUTDV4TTJCV0xsdTdHVTZVbXhiSHJl?oc=5",
-      "published": "2026-12-23T22:12:58+00:00",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPaFBkQzRyaVpocnF5UWxoazZkX1YyZlA2S2J1RmZHamFkQm8wUjhaZlhvS3lPUkhvV1BkTThJZkV3Y01PLTY3VnN5TV8zNk9Qc1dCVDFGcXY2VjZuU2JFWVZ6RGVxcG1wcWttMW5rQ0dPbTNpQ2xFT0RKaUx2U2o0STRiWEtSZXd1T1dTem1n0gGTAUFVX3lxTE5FaXBiM1BIcmp6V2hSQ0lyWTFnLWhiWVR2a1NGM293QkdnZVdTVkx6cXh6RDJJandTWTFXWVMtUWtXam5RNnNNSi1yX3JPc1I4U2s0Ny1rbldiVFhFQXhoSlFHYm9QblN2U01tZFhkTHNwS3FfQ0JKOHB1TDUwUXhJcElRWmFORUtfWHJramViNEtZUQ?oc=5",
+      "published": "2026-12-23T22:13:59+00:00",
       "is_incident": false,
       "is_closure": false,
       "side": "usa",
@@ -62,11 +62,11 @@
     {
       "kind": "statement",
       "source": "報道",
-      "title": "US President Trump says more oil is being exported through the Strait of Hormuz than before the war - Newsquawk",
-      "title_ja": "US President Trump says more oil is being exported through the Strait of Hormuz than before the war - Newsquawk",
+      "title": "Trump: More oil is being shipped through the Hormuz Strait than before the war - Forex Factory",
+      "title_ja": "Trump: More oil is being shipped through the Hormuz Strait than before the war - Forex Factory",
       "summarized": false,
-      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNQWVxLWhMcDFMTWhBUVg5OEZRQWFiZ08yVnAzRzFNYnMwM2xnOTdSN0piY2hQNHBjbUhSdXhQT0pUYlRqZUlkWkpZcU1YNXIwSUk5RDNsRWpySVlCTmcwRmc5SGpTdE81eHpydkw0UXdpRUZ5T0d5dVN5WGtmY0lncnNRMnM0dDZDbno3cHlxMUQtOExHaHR3QklHYXJwWkVQSVBSek9rdG9DY2ttaC0wSWtRVWEwUXZvV3lUTDV4TTJCV0xsdTdHVTZVbXhiSHJl?oc=5",
-      "published": "2026-12-23T22:12:58+00:00",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPaFBkQzRyaVpocnF5UWxoazZkX1YyZlA2S2J1RmZHamFkQm8wUjhaZlhvS3lPUkhvV1BkTThJZkV3Y01PLTY3VnN5TV8zNk9Qc1dCVDFGcXY2VjZuU2JFWVZ6RGVxcG1wcWttMW5rQ0dPbTNpQ2xFT0RKaUx2U2o0STRiWEtSZXd1T1dTem1n0gGTAUFVX3lxTE5FaXBiM1BIcmp6V2hSQ0lyWTFnLWhiWVR2a1NGM293QkdnZVdTVkx6cXh6RDJJandTWTFXWVMtUWtXam5RNnNNSi1yX3JPc1I4U2s0Ny1rbldiVFhFQXhoSlFHYm9QblN2U01tZFhkTHNwS3FfQ0JKOHB1TDUwUXhJcElRWmFORUtfWHJramViNEtZUQ?oc=5",
+      "published": "2026-12-23T22:13:59+00:00",
       "is_incident": false,
       "is_closure": false,
       "side": "usa",
@@ -77,11 +77,11 @@
     {
       "kind": "statement",
       "source": "報道",
-      "title": "Trump: More oil is being shipped through the Hormuz Strait than before the war - Forex Factory",
-      "title_ja": "Trump: More oil is being shipped through the Hormuz Strait than before the war - Forex Factory",
+      "title": "US President Trump says more oil is being exported through the Strait of Hormuz than before the war - Newsquawk",
+      "title_ja": "US President Trump says more oil is being exported through the Strait of Hormuz than before the war - Newsquawk",
       "summarized": false,
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPaFBkQzRyaVpocnF5UWxoazZkX1YyZlA2S2J1RmZHamFkQm8wUjhaZlhvS3lPUkhvV1BkTThJZkV3Y01PLTY3VnN5TV8zNk9Qc1dCVDFGcXY2VjZuU2JFWVZ6RGVxcG1wcWttMW5rQ0dPbTNpQ2xFT0RKaUx2U2o0STRiWEtSZXd1T1dTem1n0gGTAUFVX3lxTE5FaXBiM1BIcmp6V2hSQ0lyWTFnLWhiWVR2a1NGM293QkdnZVdTVkx6cXh6RDJJandTWTFXWVMtUWtXam5RNnNNSi1yX3JPc1I4U2s0Ny1rbldiVFhFQXhoSlFHYm9QblN2U01tZFhkTHNwS3FfQ0JKOHB1TDUwUXhJcElRWmFORUtfWHJramViNEtZUQ?oc=5",
-      "published": "2026-12-23T21:52:31+00:00",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNQWVxLWhMcDFMTWhBUVg5OEZRQWFiZ08yVnAzRzFNYnMwM2xnOTdSN0piY2hQNHBjbUhSdXhQT0pUYlRqZUlkWkpZcU1YNXIwSUk5RDNsRWpySVlCTmcwRmc5SGpTdE81eHpydkw0UXdpRUZ5T0d5dVN5WGtmY0lncnNRMnM0dDZDbno3cHlxMUQtOExHaHR3QklHYXJwWkVQSVBSek9rdG9DY2ttaC0wSWtRVWEwUXZvV3lUTDV4TTJCV0xsdTdHVTZVbXhiSHJl?oc=5",
+      "published": "2026-12-23T22:12:58+00:00",
       "is_incident": false,
       "is_closure": false,
       "side": "usa",
@@ -417,21 +417,6 @@
     },
     {
       "kind": "statement",
-      "source": "IRNA",
-      "title": "Another offending tanker catches fire in Strait of Hormuz: Iranian Navy",
-      "title_ja": "Another offending tanker catches fire in Strait of Hormuz: Iranian Navy",
-      "summarized": false,
-      "url": "https://en.irna.ir/news/86356754/Another-offending-tanker-catches-fire-in-Strait-of-Hormuz-Iranian",
-      "published": "2026-12-22T09:39:09+00:00",
-      "is_incident": true,
-      "is_closure": false,
-      "side": "iran",
-      "primary": true,
-      "sev": "A",
-      "sev_why": "船舶への実害。通航への影響が生じ得る。"
-    },
-    {
-      "kind": "statement",
       "source": "報道",
       "title": "Oil Slips From Four-Day Rally as Hormuz Tanker Strikes and Trump-Eisenkot Talks Keep Traders on Edge - BigGo Finance",
       "title_ja": "Oil Slips From Four-Day Rally as Hormuz Tanker Strikes and Trump-Eisenkot Talks Keep Traders on Edge - BigGo Finance",
@@ -547,12 +532,25 @@
       "sev_why": "船舶への実害。通航への影響が生じ得る。"
     },
     {
+      "kind": "advisory",
+      "source": "報道",
+      "title": "UKMTO confirms two vessels struck in Strait of Hormuz as oil surges further - CEO Economy",
+      "title_ja": "UKMTO confirms two vessels struck in Strait of Hormuz as oil surges further - CEO Economy",
+      "summarized": false,
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOeXh4bEVaSFdjUnIzN1MtdllyMno5cFhpU0lYQXNGU0ZmYjFqM0p3bXN2NkFPSjZkN3htUENucWM3bnFDT2pMQUFwX09VaGhSSmVNWjJoaEVWZlFBMzhNY2s1OEtVeGlKVV9zUXc1djJBX1Y5VVVrekVmdHBQQUp6N1pyU3VUakZBZ0YxQzNReHptNzljellLRHFaTWZlejZzVWQ0?oc=5",
+      "published": "2026-12-21T16:36:36+00:00",
+      "is_incident": true,
+      "is_closure": false,
+      "sev": "A",
+      "sev_why": "船舶への実害。通航への影響が生じ得る。"
+    },
+    {
       "kind": "statement",
       "source": "報道",
       "title": "Iran says it downed US drone in western Strait of Hormuz - Anadolu Ajansı",
       "title_ja": "Iran says it downed US drone in western Strait of Hormuz - Anadolu Ajansı",
       "summarized": false,
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxORldKQzJCcU9hT1NReGZ6VXNzcmp3NTQ2X0xiWkdRYXBSM0Z1Q0wtRGg1QXBzN25jVUd4YWJjWU52d3hPeU03Tnc3ZjU4T1BTeHcyZkZlQ1VUTUZRMGE5YUJPemk3a3ZYWklnY3BtR0o4Y3QzQnl3b2RYU0U5TmpLbUU4SHFNbk4wZ2o0azVkNzZWalRKREVTSFdBMXBOUQ?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNSEh0X3JxUzZPa0dJOFJYVUZGTGZJaFZKQ20ycXNTS3FwSkV5czdkVkk0UGkwUFRHUlRSUDJLRmRqRXppYjA2dmpNc2NibHVXZmZHRUZuZThnNTROem9yanQxN1hVV3l2ekR6aENZMWQ2a3lZbVJTbGFHcmVIc0lvWWtfcERGeWhnLU1zVXYwR3h4b1FPY0dxdXJ6cC1xZFpXODc4?oc=5",
       "published": "2026-12-21T14:27:54+00:00",
       "is_incident": true,
       "is_closure": false,
@@ -644,6 +642,6 @@
       "sev_why": "参考情報。"
     }
   ],
-  "updated": "2026-12-23T23:24:39+00:00",
+  "updated": "2026-12-24T03:37:06+00:00",
   "rules_url": "https://github.com/satamainuser/hormuz/blob/main/collect.py"
 }
