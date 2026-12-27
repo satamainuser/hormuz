@@ -16,7 +16,7 @@
   "tiles": {
     "ais_visible_cargo": 0,
     "advisories_7d": 25,
-    "incidents_30d": 14,
+    "incidents_30d": 15,
     "brent": {
       "price": 87.94,
       "change_pct": -0.32
@@ -144,6 +144,19 @@
       "is_closure": false,
       "side": "iran",
       "primary": true,
+      "sev": "A",
+      "sev_why": "船舶への実害。通航への影響が生じ得る。"
+    },
+    {
+      "kind": "advisory",
+      "source": "報道",
+      "title": "Iran says 4 oil tankers hit naval mines near Strait of Hormuz - Anadolu Ajansı",
+      "title_ja": "Iran says 4 oil tankers hit naval mines near Strait of Hormuz - Anadolu Ajansı",
+      "summarized": false,
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNZnQwMFhlYk12UjZWTzNRcFBORXpDd3MwUGxHa3NMemV4VjFKc1J3b2ZOa3NJRGZLX1RYcGpXdTcxTW15Zmp3VGNnSTdxalJnc3BZd1BrcnI0dUdmQjBHSEV5aGZ3aU5PSGdzTTVWM2VkWFJBSlFqaTVwV0tvU0lubVFCdlo3cDdpT2ZraTRVSTJZcURFQWtnOFdjTzRFdU5HaVYtRURPNUlGUQ?oc=5",
+      "published": "2026-12-27T12:26:21+00:00",
+      "is_incident": true,
+      "is_closure": false,
       "sev": "A",
       "sev_why": "船舶への実害。通航への影響が生じ得る。"
     },
@@ -522,19 +535,6 @@
       "sev_why": "参考情報。"
     },
     {
-      "kind": "advisory",
-      "source": "報道",
-      "title": "How the US Navy could enforce a blockade of Iran's ports in the Strait of Hormuz - ABC News - Breaking News, Latest News and Videos",
-      "title_ja": "米海軍がホルムズ海峡でのイランの港への海上封鎖をいかに実施できるか",
-      "summarized": false,
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQQnhwRldOZDVBVkV6aENhR2tlSHlCcjRaZG4tcjJoVXhqU0NuTnRONF92dGdXNHJ3WEhkcG9WeUJiUEozeWRuWnZCSTA3WEVJdU8xOG82OTZLWjZnRjFPUXJIaXF1RHBjUFNmQnh5WkdzS1ZlLUs4c3NVTlY3SWJIWHdrU09kNF9DZ3ZrRS1COGt2b19sZ1VYemJZdGFjSVXSAaQBQVVfeXFMTXBJQWpjeFNwQXkybFpBOTJpMndERnB6NGtsXzV4cTRZd2FCQXdTall6aXlvdVpWZjZod05rZkZxVlpwR0c1dUdDZTBvUjhRXzcxbHh4QmxNR1dXcjJtUU4tTUR1V3ZNbUxIcDd1TXJaVEFlWnNQc0N5cXdwcEt1WGhhbDVtck8xQWZSaXY5VURIMW9JZG82TVN3REs4Q0ZXbkNYZ2M?oc=5",
-      "published": "2026-12-25T00:09:24+00:00",
-      "is_incident": false,
-      "is_closure": true,
-      "sev": "S",
-      "sev_why": "閉鎖に言及した警報・報道。最優先。"
-    },
-    {
       "kind": "statement",
       "source": "報道",
       "title": "Iran Says Four More Tankers Hit Sea Mines in Hormuz: What We Know - Around Prague",
@@ -557,6 +557,19 @@
       "summarized": false,
       "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNQnp6U3FRTS1fZ2lVLU95cGNseU9ieDJiandYdGRxal9PR0VLZXBkOTA0VU5Wd25ieVR2M0RrTUJBR0JqRGs1bkR1SlhtZGUtWkF0TTRQZUEwcGlSbjBrREVVdlZfVkpDWU04ZVRtS3dsU3gyamExSG1mZXpRNlR3VWQ2MThoMmh4ZEpDb29pZHhHSDlYaDJkZlJCUmtxR2pCQ0hKNzBNREJRQXdad0N4WVdEbWJWaUYzNEphNFZQbzkyYlBPaUllcGFGbVhmWEcwSHdqdFpn?oc=5",
       "published": "2026-12-24T21:58:02+00:00",
+      "is_incident": true,
+      "is_closure": false,
+      "sev": "A",
+      "sev_why": "船舶への実害。通航への影響が生じ得る。"
+    },
+    {
+      "kind": "advisory",
+      "source": "報道",
+      "title": "Iranian army says it shot down US drone near Strait of Hormuz - Anadolu Ajansı",
+      "title_ja": "Iranian army says it shot down US drone near Strait of Hormuz - Anadolu Ajansı",
+      "summarized": false,
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPLTFPT1NUbmRad3BnXzVRN1pTTlJ4c256UC10OVhUUmhlT1BXd3BiZjVBVnF5Y3p2T3lmRndQTVNaNlhUeDNoNTQwSlVROEhXT1JSOGlqWU90UjdjbllmbWJXUjRxaEQzbVFJTC00aFpfMXM5VTdVS1ZJRGFzeFFndkNRTzUzaDhkN1NOdEIwNmlsV21nNkdZSjJSZGtSN2FRemZ1bC1XemlFQQ?oc=5",
+      "published": "2026-12-24T20:53:35+00:00",
       "is_incident": true,
       "is_closure": false,
       "sev": "A",
@@ -619,23 +632,8 @@
       "primary": false,
       "sev": "C",
       "sev_why": "参考情報。"
-    },
-    {
-      "kind": "statement",
-      "source": "報道",
-      "title": "Iran says four more oil tankers catch fire in Strait of Hormuz after hitting sea mines - Saudi Gazette",
-      "title_ja": "Iran says four more oil tankers catch fire in Strait of Hormuz after hitting sea mines - Saudi Gazette",
-      "summarized": false,
-      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOOWR1S3FQbjg2ellkRG9KemhXQklBWm5JRkdadXBDeG9jd3NPcjJxa0FsMTVHUVdTNlp5eHV3UXlYQnp1YUNIcUhIWWVRcGNzczJ4T1RjaVl0QVRaTzZDZi1PdjhPbXJ5OG5ZeThJSWx5QlRhZDBKODJOV0hDZ1ZvNUhrNk84NDlKcGNpMHI0V1RBaW5rbEt0MEktMmVsZnBnbHhUTF9FQWcwampKQlVPd1BSUjRudDhHOGowam1aOGZGbGx1MlE0b0FGUkZNY3gy?oc=5",
-      "published": "2026-12-24T12:28:00+00:00",
-      "is_incident": true,
-      "is_closure": false,
-      "side": "iran",
-      "primary": false,
-      "sev": "A",
-      "sev_why": "船舶への実害。通航への影響が生じ得る。"
     }
   ],
-  "updated": "2026-12-27T17:58:15+00:00",
+  "updated": "2026-12-27T22:04:19+00:00",
   "rules_url": "https://github.com/satamainuser/hormuz/blob/main/collect.py"
 }
