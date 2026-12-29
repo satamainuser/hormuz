@@ -16,16 +16,16 @@
   "tiles": {
     "ais_visible_cargo": 0,
     "advisories_7d": 25,
-    "incidents_30d": 15,
+    "incidents_30d": 16,
     "brent": {
-      "price": 88.2,
-      "change_pct": -0.02
+      "price": 88.96,
+      "change_pct": 1.1
     },
     "feeds_alive": "3/4"
   },
   "closure_talk_90d": 7,
   "days_since_change": 0,
-  "days_logged": 168,
+  "days_logged": 169,
   "statements": {
     "iran": {
       "kind": "statement",
@@ -45,20 +45,78 @@
     "usa": {
       "kind": "statement",
       "source": "報道",
-      "title": "US Drone Downed in Hormuz; Trump Reacts to Iran’s Strengthening Nuclear Capabilities - نورنیوز",
-      "title_ja": "US Drone Downed in Hormuz; Trump Reacts to Iran’s Strengthening Nuclear Capabilities - نورنیوز",
+      "title": "Donald Trump says Iran war in 'final period', claims US has 'total control' of Hormuz - The Economic Times",
+      "title_ja": "Donald Trump says Iran war in 'final period', claims US has 'total control' of Hormuz - The Economic Times",
       "summarized": false,
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQdGhaODJ6OHEwdzBYVkI3enhBQnhGa2duaDhUVzMwLXFtNWNISHhPNnV3VElXQ2NDdE5meFFrSFg2dE9DVGU5NkpXeDg3QVRSQkdHVnd2ckN2RlZScEwxWDJVZlJBaVNhLVVQempoSmhNaEkxVmJTMjAxaWRsUXhJVFh1R2FhYk5WSWl1VE1MRDk3dHc3elVaTE1OU25aZ3dvV216TTRIdm5yVS14VGlmbWJXSEVmQ0hDa1A0dW14OFJqSDZVWDZkd045VQ?oc=5",
-      "published": "2026-12-28T05:09:00+00:00",
+      "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPLVp6bkZiNWN3WkJCWXJuaE1xeTl6NVBmc1RleFU1OXB3YndydjJPTU9NajVXMnhuRWV5c2tOWTJRX3ZXQ19FOXNrdGNVYkdfY0lDc19fU1RzNUtlR0NiMmdaOWlnZ05FZXZSYjVRbXplVWJiXzdpVjdqTHFDTWM4SDk1TlE1YnhXb1AtNHRRNDZ4c1cxUmdRN1VTUUI0cV8yZXhpYWZUNThPUUtGSGhPUDdCSGNoSEVTQXNKbGdNUnNFSUxhdEo0ZHozWVM1V1pyR1VIQjZvNXJuZlpsVnFLNjRfbGtOTjlKdktoQjZRVERRZ1BYMzBn0gH8AUFVX3lxTE5haGVjdUxHR19EQ2MzQld5Z1VncDVBZ3I4UU9oWk04dDByNjcxLTRwOFBodm1TTG5ldTZXUUxpcjlRc29tR2wxdkRBVmtNQzJIQ3I5a0dyZkJjZnpZRVpKdGVHV2FfbEdYNnQyUkRhQTN1TmlnVkxqS1pXekFDMzJBMHhIeXltd0pBZTROZEY4MzNyZS02MUVjWXRKUjg2a0k2dVloMzN0NnV3SEplWkk3OThwRm9sa21FX0F2cHJWRFRtSFl0ZF9rWjlPSFdTTlR0STFVRWJLc054WmtsUFZWaWJhdTFZS084M3ZxWVFGYklyZkhkOUdxZDBOYg?oc=5",
+      "published": "2026-12-29T01:32:36+00:00",
+      "is_incident": false,
+      "is_closure": false,
+      "side": "usa",
+      "primary": false,
+      "sev": "C",
+      "sev_why": "参考情報。"
+    }
+  },
+  "feed": [
+    {
+      "kind": "statement",
+      "source": "報道",
+      "title": "Donald Trump says Iran war in 'final period', claims US has 'total control' of Hormuz - The Economic Times",
+      "title_ja": "Donald Trump says Iran war in 'final period', claims US has 'total control' of Hormuz - The Economic Times",
+      "summarized": false,
+      "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPLVp6bkZiNWN3WkJCWXJuaE1xeTl6NVBmc1RleFU1OXB3YndydjJPTU9NajVXMnhuRWV5c2tOWTJRX3ZXQ19FOXNrdGNVYkdfY0lDc19fU1RzNUtlR0NiMmdaOWlnZ05FZXZSYjVRbXplVWJiXzdpVjdqTHFDTWM4SDk1TlE1YnhXb1AtNHRRNDZ4c1cxUmdRN1VTUUI0cV8yZXhpYWZUNThPUUtGSGhPUDdCSGNoSEVTQXNKbGdNUnNFSUxhdEo0ZHozWVM1V1pyR1VIQjZvNXJuZlpsVnFLNjRfbGtOTjlKdktoQjZRVERRZ1BYMzBn0gH8AUFVX3lxTE5haGVjdUxHR19EQ2MzQld5Z1VncDVBZ3I4UU9oWk04dDByNjcxLTRwOFBodm1TTG5ldTZXUUxpcjlRc29tR2wxdkRBVmtNQzJIQ3I5a0dyZkJjZnpZRVpKdGVHV2FfbEdYNnQyUkRhQTN1TmlnVkxqS1pXekFDMzJBMHhIeXltd0pBZTROZEY4MzNyZS02MUVjWXRKUjg2a0k2dVloMzN0NnV3SEplWkk3OThwRm9sa21FX0F2cHJWRFRtSFl0ZF9rWjlPSFdTTlR0STFVRWJLc054WmtsUFZWaWJhdTFZS084M3ZxWVFGYklyZkhkOUdxZDBOYg?oc=5",
+      "published": "2026-12-29T01:32:36+00:00",
+      "is_incident": false,
+      "is_closure": false,
+      "side": "usa",
+      "primary": false,
+      "sev": "C",
+      "sev_why": "参考情報。"
+    },
+    {
+      "kind": "advisory",
+      "source": "報道",
+      "title": "US military strikes Iranian sea drone possibly trying ‘to lay mines’ in Strait of Hormuz - The Hill",
+      "title_ja": "US military strikes Iranian sea drone possibly trying ‘to lay mines’ in Strait of Hormuz - The Hill",
+      "summarized": false,
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQRlBvMlI4cFNram5jWGZuSmtNU2xnVk1kcVc1bTl3ZUZjY0xqMHNDVGllY1dPaUFnLWtuUE1oYk9jTkpSeXRkcUF0VGMzVFhabUZSejVncjlZMm9MV1VNekVrSGVwejU3M19IaDROcmV0UVdIUEpjb05EVFB3T2hKc3B4aEt6MDFPY0HSAY8BQVVfeXFMT3RRelBJbWVmay1FOEZfbTRNMnV3S3VmNGdCaFpNbXlFNld1SWQ5UllQeTZZYXU5WEpHR19kbEJReE83cVpOWE5hQm1yMmJxakJYSEFxYW5ha3RGdk5JQmJrUzFGVjR2QUpySmlNdUdkaWczNF9lTm9na001ZE5zTUl3M2YtYUthVzlCRmluRnM?oc=5",
+      "published": "2026-12-29T00:45:00+00:00",
+      "is_incident": true,
+      "is_closure": false,
+      "sev": "A",
+      "sev_why": "船舶への実害。通航への影響が生じ得る。"
+    },
+    {
+      "kind": "statement",
+      "source": "報道",
+      "title": "'We're not fighting': Trump claims US has 'total control' over Hormuz, war in 'final period' - The Times of India",
+      "title_ja": "'We're not fighting': Trump claims US has 'total control' over Hormuz, war in 'final period' - The Times of India",
+      "summarized": false,
+      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQUFdNQUdIazQxVW5SS082NTQyVmdCUzhSUmdHVmJMV2ZaUnRJN0w0Tmp0cnhoN2NtSklOUXhWNmhJaE9RRi1pa0RlSWxRSU83bkU0WUFHTlpRbXNZdDcyc1hSd3FoWmZHVEtWTXBOMVM0aXdVNjRoaHpoNWprMjFaS0xPblh2VkdmNGR4OG04VVBXZ2hTakJtVHUwWXFOVW1sTUwyU2M2RHg4NXdpaHdsVU1KVkl3dDBNVkVQdm5QalZDNk5mRnNQTnVCUGozM2xDVmZMa0U4NkRNSUhSc0hwRzlhQlFSNFI2a1HSAe8BQVVfeXFMTWFPM3pVamxuaWlMRUVsdjljVlhtb3dZcm9HYU1yRGVHbXp1emp5UlFubmw4elE3NGhRaDR6Y0NvS3d0OFowZ2RRVFdGVXNMOFptZmJMVGFtUl9mUnZDc3NuX1ZMdDVybXZ6N3lQdEU0S2o3TmhmWk5rUzVPMnlsRUxIdU1aUm40UndwUGJ2c0U0Rkc3ZmVROXZBbjNjYkZCMmhtWVFUbDM4NERidm12Yy1FQUMyczI2QXVRUjE0Y0NHY2NsVjFNWlhIZV9Jbm5zdGs4bF9iMnZfUkpBT3JST3ozWTlKVDMtdFNNalhwdUk?oc=5",
+      "published": "2026-12-28T23:58:00+00:00",
+      "is_incident": false,
+      "is_closure": false,
+      "side": "usa",
+      "primary": false,
+      "sev": "C",
+      "sev_why": "参考情報。"
+    },
+    {
+      "kind": "statement",
+      "source": "報道",
+      "title": "U.S. Destroys Another Iranian Mine-Laying Drone Days After Trump Administration Dismisses Hormuz Mine Threat - gCaptain",
+      "title_ja": "U.S. Destroys Another Iranian Mine-Laying Drone Days After Trump Administration Dismisses Hormuz Mine Threat - gCaptain",
+      "summarized": false,
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOdDBiN3RxbExwa1ZVZFBvcHF5Q0hUS3BiQUZhLVJHNWVreTNuVFVFeTRxUHRINTFiQ0RvRzY0MVM5eHFlYVBXX3Jwb0w0VUE1eTVnRVA3ZkZKQUFIbU04WFo3UTNtUzhHOVJwYVVFUkpoUktIRGkwdmxNM0NQUGdnb2VYN19oU0RtOVA4dnlBdWsxMVlUOWdVbTBmd3ZnVGlmRFU0ZUVONVN3OXc5NHU2QkVwT25BaTVaNWZOZnBsYkY4MHF6VGRyRw?oc=5",
+      "published": "2026-12-28T23:51:59+00:00",
       "is_incident": true,
       "is_closure": false,
       "side": "usa",
       "primary": false,
       "sev": "A",
       "sev_why": "船舶への実害。通航への影響が生じ得る。"
-    }
-  },
-  "feed": [
+    },
     {
       "kind": "advisory",
       "source": "報道",
@@ -319,21 +377,6 @@
     },
     {
       "kind": "statement",
-      "source": "IRNA",
-      "title": "IRGC Navy reports explosions aboard two oil tankers near Strait of Hormuz",
-      "title_ja": "IRGC Navy reports explosions aboard two oil tankers near Strait of Hormuz",
-      "summarized": false,
-      "url": "https://en.irna.ir/news/86360710/IRGC-Navy-reports-explosions-aboard-two-oil-tankers-near-Strait",
-      "published": "2026-12-27T13:32:08+00:00",
-      "is_incident": true,
-      "is_closure": false,
-      "side": "iran",
-      "primary": true,
-      "sev": "A",
-      "sev_why": "船舶への実害。通航への影響が生じ得る。"
-    },
-    {
-      "kind": "statement",
       "source": "報道",
       "title": "Shafaq News..Iranian Navy reports two tanker fires near Strait of Hormuz - شفق نيوز",
       "title_ja": "Shafaq News..Iranian Navy reports two tanker fires near Strait of Hormuz - شفق نيوز",
@@ -486,6 +529,19 @@
       "sev_why": "船舶への実害。通航への影響が生じ得る。"
     },
     {
+      "kind": "advisory",
+      "source": "報道",
+      "title": "Iran says another oil tanker catches fire after striking mine near Strait of Hormuz - Anadolu Ajansı",
+      "title_ja": "Iran says another oil tanker catches fire after striking mine near Strait of Hormuz - Anadolu Ajansı",
+      "summarized": false,
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOLW1rUjlaSDNDVGhPNTcyYm8zX09OalNEWmhKck1ZV1duNndHLWtHZVpWWUg5NkhDNV9hck9JMVl1Yml2S2xQV3pJcGR1UTlVOXloSzdBWWtYY0RpeXVsc3pLOXVqeU1faUxWcDE3TUZqeDJiekZlRjNaSEZaSE12eld2ZUE4YmFjWjhsVmVMZjlaQTlaRFk2S0FJSGxJZlY4ZmF3VndSc3lleHRPUkt1ZG8yeS1zZXZKSjJtcWNTcjdCUQ?oc=5",
+      "published": "2026-12-26T09:14:14+00:00",
+      "is_incident": true,
+      "is_closure": false,
+      "sev": "A",
+      "sev_why": "船舶への実害。通航への影響が生じ得る。"
+    },
+    {
       "kind": "statement",
       "source": "報道",
       "title": "Iran says another oil tanker catches fire after striking mine near Strait of Hormuz - Anadolu Ajansı",
@@ -548,21 +604,6 @@
     {
       "kind": "statement",
       "source": "報道",
-      "title": "Iran claims four oil tankers hit naval mines in Strait of Hormuz in a single day - The Economic Times",
-      "title_ja": "Iran claims four oil tankers hit naval mines in Strait of Hormuz in a single day - The Economic Times",
-      "summarized": false,
-      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQZU00c0RQNFp1UlQxV0h2ZTB4Y2RaTTd0ZzdNdHFrcmxlQWg3cXRVN3VQOUtpYXpqSjBtZFo4WlhlX0VQYTdoWG14NG1fT3BURXZBb2NobEMtM0dBTThoMVRWemhSVW9fYy1CVVJiS09HWll3ZTh4VF9iem96S0U2c014R1RhcFhtclU0Ui1uRFJxcnBlWXVjZ3FJd01faHV6SUFUTTFaNjQtdE5JMUNWTUZmS3BseXJrMUxNaXhGOXc2TWZybUFfZV85N1NLR2k4UF9ROGRUdG1FLWlfR0UtUdIB5gFBVV95cUxQTlMxWmUwbWI5MTJaVFV4RV9Gal8yMTh3WlFSakMtTm96bXNvbzVLOGhLc3VZR2tDOFhzTHI4Ni1EMFRWSFJRSXpyeDU5VkMya2dhMWRxdDdNNDRpd29kcUVucHVCZGgzTkpMYmI4bWZiRXJaOEwtYmVncVg3VjVKQ0NUbGNjLXJoU2xuaXA1OGtITm1wTEdTWHVhMGZmSDljdENiTWJKTlZFOXJwOHV0bGY2TFRGd0ZQWERBRnFPRzJIZGxzZ1J1ZVBIUXg4dzNTcHNWQzJhRm1hUWhyZ29JQmlhT1Q1Zw?oc=5",
-      "published": "2026-12-26T00:59:12+00:00",
-      "is_incident": true,
-      "is_closure": false,
-      "side": "iran",
-      "primary": false,
-      "sev": "A",
-      "sev_why": "船舶への実害。通航への影響が生じ得る。"
-    },
-    {
-      "kind": "statement",
-      "source": "報道",
       "title": "Iran says 2 tankers hit mines, catch fire west of Strait of Hormuz - Anadolu Ajansı",
       "title_ja": "Iran says 2 tankers hit mines, catch fire west of Strait of Hormuz - Anadolu Ajansı",
       "summarized": false,
@@ -578,19 +619,6 @@
     {
       "kind": "advisory",
       "source": "報道",
-      "title": "US targets mine-laying vessels in the Strait of Hormuz amid blockade disrupting global oil markets - ABC News - Breaking News, Latest News and Videos",
-      "title_ja": "米国、ホルムズ海峡での機雷敷設船を標的に　石油市場を混乱させるブロケード",
-      "summarized": false,
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOMzRPSjlIQTd4QndKdm9CUHk1ZWxIaktfOERjc1A3VHpYMHV0Z1Zkd3dGNURqMFJFR3l4LXo3OU5scG96QXhMd0F5TGthdlVzbmg0QVVHbnktU096TkFWUnc5QU9UV0xvTk1jbDY3eGFJaWZXN19UOEJvbTF6eFdFcW13cWxwdWRDVzU1OEl6c2ctT3ltYVJZN0d1a3hvQdIBowFBVV95cUxPUktnalZhVFFxNkhBTHFVS0tOSVBzVE5rZWFhcHhQUVk5dnlocFVZQWdNeHlNQ2pwY0ctTHp6dkQ1WFh1djJsUkQxZ3RZR3NkbVVJOWNCNTFqdFl5eUpMc044SVlwQVMyeldla2VYZ2FxVG5ud1RvTVlKNVc1d0FMNjZSemNubmdydW5BRE1peGVjdmJNSFF5QVZ2OGtNMTVHY09B?oc=5",
-      "published": "2026-12-25T18:32:13+00:00",
-      "is_incident": true,
-      "is_closure": true,
-      "sev": "S",
-      "sev_why": "閉鎖に言及した警報・報道。最優先。"
-    },
-    {
-      "kind": "advisory",
-      "source": "報道",
       "title": "Iran Says it Facilitated Safe Passage of Chinese Ships Through Strait of Hormuz During War - Kurdistan24",
       "title_ja": "Iran Says it Facilitated Safe Passage of Chinese Ships Through Strait of Hormuz During War - Kurdistan24",
       "summarized": false,
@@ -600,34 +628,8 @@
       "is_closure": false,
       "sev": "B",
       "sev_why": "警報・報道。"
-    },
-    {
-      "kind": "advisory",
-      "source": "報道",
-      "title": "US Says Iran Is Lying About Tankers Hitting Mines in Strait of Hormuz - The Defense Post",
-      "title_ja": "US Says Iran Is Lying About Tankers Hitting Mines in Strait of Hormuz - The Defense Post",
-      "summarized": false,
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPOWRSZGpIWjdBR3lIbkg4alpucnJPUDRiaXByb1V3bnFoMXdFNHpjYjVaMGxUNXVnQzVIRHZKUGJfQll1c0NtcWlKU2x5RzAyUUR4NU5SZGw0cFoxZHltZWx6Y1J4WW11X3I5WlFwTGtXTXR3SnJsVjkzMXRQZm1Mdkl5X1lFb2FZcFVpRVdrTVlSWU40X1ZNeEI1ZHdaeHNRZDluNEhVOV9vTXF5?oc=5",
-      "published": "2026-12-25T13:07:02+00:00",
-      "is_incident": true,
-      "is_closure": false,
-      "sev": "A",
-      "sev_why": "船舶への実害。通航への影響が生じ得る。"
-    },
-    {
-      "kind": "advisory",
-      "source": "報道",
-      "title": "Strait of Hormuz blockade hands oil traders record payday - Le Monde.fr",
-      "title_ja": "Strait of Hormuz blockade hands oil traders record payday - Le Monde.fr",
-      "summarized": false,
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNa2FrZWtKb2tKbjRmaUxxV1k1dVF5a2VWazdPVktKMWNBX2R1MlQyZFF5VlV3VWtmWDZyLWZrOWFScFJGTVhXamJIMFU2ekNDdV9ad2JGMFBUNnVTejRFTmtQbzJnVUdZRjdtN1p3S3ZWNV95MDZQclNzbkJLdUJfNm1RSW1vYzI5QXlvclBqWXFfeHZYWFlMMGRlczdYbEQwaWptM2RyVmhyUXdwRWtRbXBkNXdQTlZjNlFQdTh0RjVWUVlBekI2eVM0OA?oc=5",
-      "published": "2026-12-25T13:00:07+00:00",
-      "is_incident": false,
-      "is_closure": true,
-      "sev": "S",
-      "sev_why": "閉鎖に言及した警報・報道。最優先。"
     }
   ],
-  "updated": "2026-12-28T21:01:14+00:00",
+  "updated": "2026-12-29T03:55:24+00:00",
   "rules_url": "https://github.com/satamainuser/hormuz/blob/main/collect.py"
 }
