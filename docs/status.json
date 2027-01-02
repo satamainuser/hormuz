@@ -10,14 +10,14 @@
   "tiles": {
     "ais_visible_cargo": null,
     "advisories_7d": 25,
-    "incidents_30d": 11,
+    "incidents_30d": 13,
     "brent": {
       "price": 90.26,
       "change_pct": 7.04
     },
     "feeds_alive": "2/4"
   },
-  "closure_talk_90d": 6,
+  "closure_talk_90d": 7,
   "days_since_change": 0,
   "days_logged": 173,
   "statements": {
@@ -39,20 +39,74 @@
     "usa": {
       "kind": "statement",
       "source": "報道",
-      "title": "How US dropped GBU-43 bomb on Iran island used by IRGC to threaten Hormuz shipping — Operation Epic Fury resumes - Gulf News",
-      "title_ja": "How US dropped GBU-43 bomb on Iran island used by IRGC to threaten Hormuz shipping — Operation Epic Fury resumes - Gulf News",
+      "title": "Trump vows to continue Iran war as Tehran says Strait of Hormuz is closed - PrimeXBT",
+      "title_ja": "Trump vows to continue Iran war as Tehran says Strait of Hormuz is closed - PrimeXBT",
       "summarized": false,
-      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPTGxfZnFrYll5TFA3ZUhQVGFCTXFXTHR4cDMxeXIwSkZxbkt5YkFOQW5zc0JZQm9hVFd5TEJkRFNEVC04NWgxTGlDdUZJR1BJNmNzUVV5ckctdFFndTZJVTdCN04wZkFBc2VQUnR4djVybWd2Tm1UN05Vejd3RnVkTklxUF9TM0h3c09LTGVzelFGSXpueU12OUNLeGQ1LXJ2UEdldkpKVm5ORUpxUWc3Yl9tcFliTENTMDBsWmNtUWRYamhlakJWam1Wcm1DM1XSAeIBQVVfeXFMTjY2NEYxbHFuUDIwNTNpQWpIa2RLN0pEWFdRcnlETEQ2NDIzZjdxbThWXzZ0eDI1RTB2akw0TDUtZHZWU1RpeGUtQlg1ZDNCQUZKLVNIUFdPV2g0RDBQTFV4ejV0ZlJ6M2pKTkJxRjRaa0xwb2lJQ2VuSWFMZVJCN1B3WWZlMmJzOG9HU3F6ck5MY2dFNm94TkZMT3dkbllBSzhuYTdmS0tkU01CcWRhTFFHRjZleGxydXprQWxBV21iT2Z3SjBDUjNDbUIwczZsSWI3N2NGTFMtVkU0MUNSd2tnQQ?oc=5",
-      "published": "2027-01-02T03:27:45+00:00",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPUHpGblNZWDRGSURpQkdCOWp1Q0dsVjRjWTlWTXFKMERFTXB1aHVmQTBZdmJEWGpmSV9LZkZjT014b01PYUdVZ2sxamhXaTd3aTdhMjBFTGdoWjhtMGVKSWFILXg2NnJObkU2aHhaZDBGSFQzS3N6SGtxSnIzdkk1blpxLVhmQVowQTQ2WlcyQVdtdFVGNnpwSHV0ZnEyLUNW?oc=5",
+      "published": "2027-01-02T16:02:02+00:00",
       "is_incident": false,
-      "is_closure": false,
+      "is_closure": true,
       "side": "usa",
       "primary": false,
-      "sev": "C",
-      "sev_why": "参考情報。"
+      "sev": "B",
+      "sev_why": "発言のみ。実際の通航状況とは別。"
     }
   },
   "feed": [
+    {
+      "kind": "statement",
+      "source": "報道",
+      "title": "Trump vows to continue Iran war as Tehran says Strait of Hormuz is closed - PrimeXBT",
+      "title_ja": "Trump vows to continue Iran war as Tehran says Strait of Hormuz is closed - PrimeXBT",
+      "summarized": false,
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPUHpGblNZWDRGSURpQkdCOWp1Q0dsVjRjWTlWTXFKMERFTXB1aHVmQTBZdmJEWGpmSV9LZkZjT014b01PYUdVZ2sxamhXaTd3aTdhMjBFTGdoWjhtMGVKSWFILXg2NnJObkU2aHhaZDBGSFQzS3N6SGtxSnIzdkk1blpxLVhmQVowQTQ2WlcyQVdtdFVGNnpwSHV0ZnEyLUNW?oc=5",
+      "published": "2027-01-02T16:02:02+00:00",
+      "is_incident": false,
+      "is_closure": true,
+      "side": "usa",
+      "primary": false,
+      "sev": "B",
+      "sev_why": "発言のみ。実際の通航状況とは別。"
+    },
+    {
+      "kind": "advisory",
+      "source": "報道",
+      "title": "Hormuz Shipping Halts Again as Iran Threatens Attacks on Energy - Bloomberg",
+      "title_ja": "Hormuz Shipping Halts Again as Iran Threatens Attacks on Energy - Bloomberg",
+      "summarized": false,
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPdFBnVVNVSERGRDNka1hva3pBYlZhQkVSR0NjUjRRekg3R3B0SmZxRXZ0VjdxRzdfZks5YUtZY0pWV2J4X0dYYzBUbFlGRER3VEtobWNoTzRUdFBTc2l1UnhkUDhsbERZTmk2RnFvOXN2N0kxMUw5VWU4bGk5aERweTRRaTJqRmFOcmt2eGFvalU1SHMzWWgteWZ6UXlFMVhIUU9RM09iZU14Z2YwNzJYci1n?oc=5",
+      "published": "2027-01-02T14:10:02+00:00",
+      "is_incident": true,
+      "is_closure": true,
+      "sev": "S",
+      "sev_why": "閉鎖に言及した警報・報道。最優先。"
+    },
+    {
+      "kind": "advisory",
+      "source": "報道",
+      "title": "'Strait Of Hormuz Is Now Closed’: Iran Pulls Its Biggest Lever As War Escalates - NDTV Profit",
+      "title_ja": "'Strait Of Hormuz Is Now Closed’: Iran Pulls Its Biggest Lever As War Escalates - NDTV Profit",
+      "summarized": false,
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQMUFDZ1NUSlRaTkE3TGZvTEtqblk4eXRxcWU4dGEyWUMwczJURXhYNXVlVE5yUkYxSV92Um40Q0ZqZ09CUlZzRzE3c1BYWDR4cVo5OU0wR0dwUWpBcTJYQXJVR3JZT2liOHRJQ1J4bVZXNnk3Y0tqNzE4VF9WTGdFUWo4Z0VxaU03NGNzTmYwTW9WY0RTczBPVHh3XzJJSXVtaUFFVTR3b1ZleWs1ZU1wYVRNLWpNX0dMc2c?oc=5",
+      "published": "2027-01-02T14:04:59+00:00",
+      "is_incident": false,
+      "is_closure": true,
+      "sev": "S",
+      "sev_why": "閉鎖に言及した警報・報道。最優先。"
+    },
+    {
+      "kind": "advisory",
+      "source": "報道",
+      "title": "Is the Strait of Hormuz closed? US tells ships not to cross as Iran bans tankers at Gulf terminals - Nacionale",
+      "title_ja": "Is the Strait of Hormuz closed? US tells ships not to cross as Iran bans tankers at Gulf terminals - Nacionale",
+      "summarized": false,
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNdEVKR3pNT0R0MlRHWTAxQ2s3TjRRWU9ORVh5Nm44blFJNkpzcm5qOXVVeWhLYnhFM1VIdmMwQmhFNHFHWVlGZmNIakFOZFBCYS1hNzZLcnMteFVIWnNPbm8tQV9wb2JxcVd1eXFRV3F0TDFjOVFycU4yTi1Yd0kzOXJEVEI5MVByVkhvLUNxb2t2X2Z6SFAtbVlmcnY3LU95cEU2Q3kyTU9lTFJ0US15RXozT0V2M1l3Yk9ERldDS0QyZ2M?oc=5",
+      "published": "2027-01-02T09:41:16+00:00",
+      "is_incident": false,
+      "is_closure": true,
+      "sev": "S",
+      "sev_why": "閉鎖に言及した警報・報道。最優先。"
+    },
     {
       "kind": "advisory",
       "source": "報道",
@@ -141,18 +195,18 @@
     },
     {
       "kind": "statement",
-      "source": "IRNA",
-      "title": "Two supertankers explode east of the Hormuz Strait, north of Ghanam Island",
-      "title_ja": "Two supertankers explode east of the Hormuz Strait, north of Ghanam Island",
+      "source": "報道",
+      "title": "IRGC Says Two Oil Tankers Hit Mines And Caught Fire Near Hormuz: 5 outlets compared - NewsCord",
+      "title_ja": "IRGC Says Two Oil Tankers Hit Mines And Caught Fire Near Hormuz: 5 outlets compared - NewsCord",
       "summarized": false,
-      "url": "https://en.irna.ir/news/86365279/Two-supertankers-explode-east-of-the-Hormuz-Strait-north-of",
-      "published": "2027-01-01T12:29:52+00:00",
-      "is_incident": false,
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPZ00wZDZWRTZra3hkNkNaeXhmUi1WUlYyOVhGUTRZOEU0UkdEd0VsbVgyejBqYTdHZkRYTlVIc1h6b3dtQW9reTN2NlQ4U29UZlNOOGowZ0ZIMzZjazJRSzRUMmc3cC12TGVPcW9zX1NZV2hfMlJhS0pDRE9KeXloRi1CdFdWNHBCNE9RY25wM05YbjdLb1dla09ibHVHMGo4RW9PUWFHSFVRc1Y2dnRQRlByWHM3X3Z3RUM5V05pSl8zSHhhQ0lvRVdhbENiMUh5Tjhz?oc=5",
+      "published": "2027-01-01T12:34:56+00:00",
+      "is_incident": true,
       "is_closure": false,
       "side": "iran",
-      "primary": true,
-      "sev": "C",
-      "sev_why": "参考情報。"
+      "primary": false,
+      "sev": "A",
+      "sev_why": "船舶への実害。通航への影響が生じ得る。"
     },
     {
       "kind": "statement",
@@ -241,19 +295,6 @@
       "sev_why": "船舶への実害。通航への影響が生じ得る。"
     },
     {
-      "kind": "advisory",
-      "source": "報道",
-      "title": "Iran fails to plug the Strait of Hormuz - The Economist",
-      "title_ja": "Iran fails to plug the Strait of Hormuz - The Economist",
-      "summarized": false,
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNSzdxSndlMEVmOEFSdGtZcXk1ME80QVJNYlI5ajZsNjZMNGZhMllIZFpOYVVkTEJyVW5JbHBoeTZLRjBnZnpEd2lLcUF4QS1YRklxYVJJRmtBcTdsWFp6eWZSeW9MX0VBZ1lvcXIyal9TbHVQQUZrMjBvbTg0MVRQVGUxNnI4TjdmTUt2WnBxRW9OQXpZWW5r?oc=5",
-      "published": "2027-01-01T05:00:06+00:00",
-      "is_incident": false,
-      "is_closure": false,
-      "sev": "B",
-      "sev_why": "警報・報道。"
-    },
-    {
       "kind": "statement",
       "source": "報道",
       "title": "Donald Trump weighs Iran strikes as tensions in Strait of Hormuz escalate - The Jerusalem Post",
@@ -310,47 +351,6 @@
       "primary": false,
       "sev": "A",
       "sev_why": "船舶への実害。通航への影響が生じ得る。"
-    },
-    {
-      "kind": "advisory",
-      "source": "報道",
-      "title": "Strait of Hormuz is not just a chokepoint, it is a weapon - Arab News",
-      "title_ja": "Strait of Hormuz is not just a chokepoint, it is a weapon - Arab News",
-      "summarized": false,
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQekVBNHZUSU9RSzlKbjBWRk9zZjdQdHRQWHlSMVRtVkF2Y21mZ0dwU3lua1BtSW1YeHBRZGRIM251a3lvVVpTcHhDb3FldFRHNlMxUjJCSGZOaXgzaUVhdFlDdXR4bUp3cWlkZDlNTjBmVXg2QVZpSGQ2WGhFczZWSFBpM2xRQWtnN0E1SzVtb1lMLXVhUW9kNzZTaXA2QQ?oc=5",
-      "published": "2026-12-31T16:25:23+00:00",
-      "is_incident": false,
-      "is_closure": false,
-      "sev": "B",
-      "sev_why": "警報・報道。"
-    },
-    {
-      "kind": "statement",
-      "source": "報道",
-      "title": "If Trump strikes Iran again, securing the Strait of Hormuz must come first - Fox News",
-      "title_ja": "If Trump strikes Iran again, securing the Strait of Hormuz must come first - Fox News",
-      "summarized": false,
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQcy1OeF96QU1VWDBxRnUtaDJxXzJqbm9Yek5HeGxOUUxBeDBQSmwtQ1VFRXhEVFk3eDdpclRfcHpxenZuN3VMU1p6Z3QwTWc4TVI1OGRUQ0xRaTVyWlY4MHRoazZQLXNMSEM2aDREM2lEMzlGTDlRanloak1mYjIydnpHUVhfazNSZGFieVFsOVd5Rk3SAZgBQVVfeXFMTy1ZZ3k1OHprVjE3cWhTRWs2bnZmVXZTZThjMUNZNTRlQ28wVHUydTN3dHZXVlJBOXg3bTFYN1RwQ3AxLWJVejhFUFFGZGtfelQwNW0zOFoycGsxZS1laUF2SkpYNlFmQk5ob095X2lRMURKeU90OG1iY2VSYVpIVlBQWWYxa0ZBVV93V09jOWY2a0VxeGJJR2M?oc=5",
-      "published": "2026-12-31T16:09:22+00:00",
-      "is_incident": true,
-      "is_closure": false,
-      "side": "usa",
-      "primary": false,
-      "sev": "A",
-      "sev_why": "船舶への実害。通航への影響が生じ得る。"
-    },
-    {
-      "kind": "advisory",
-      "source": "報道",
-      "title": "Strait of Hormuz traffic remains 81% below pre-war levels amid war, blockades in 2026 - Middle East Monitor",
-      "title_ja": "Strait of Hormuz traffic remains 81% below pre-war levels amid war, blockades in 2026 - Middle East Monitor",
-      "summarized": false,
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNX1B2MjlPaGxXaXNFWDlsaTVVNy15ZUlPM3BSV3d5NnR5b2JWNFZpNzlNem43Uzh1NTFhYmY5N3VxTF9YUGUyUk5YM3hoRE5xdjFkdnVMaE9sMUVGNjVleGpjSzVmckdxNzRRSm9MSHNweGRfYTEyZHlQeC1WYXlFbkxMcmpFVXVRbENMY2VQRUVOTFV3cV90UkF2R0hrdkdkVW9JUW5WVE1lMi1ZdHRWcjZzYm9SYUljWG9GeEtvdlRjVG8zY1HSAcsBQVVfeXFMTllGb05KTExVUUgzTHNqMTZHWll3Q1NzcllsbGxESExDUGVxR1F6SS1TdDJxejFvQ3VmeXJyV1g2YlMwRHRaMGVxM2tiUXNwYVNDWkZRMm5jVkNZRTBoRUxDdWw2STJiYnpBVDkzUHkzMl80SzNyNVZtb05OYWNFaHdRYlpZSUY1alRITmxxMUtHRTRhcG5BVjJXdkNBQi1TdkVtelVuZ2xpS3cwOV9QdC1vVkkycjNDZXd6LTVKU3cySHZwN3FZWjFTaEE?oc=5",
-      "published": "2026-12-31T15:16:46+00:00",
-      "is_incident": false,
-      "is_closure": true,
-      "sev": "S",
-      "sev_why": "閉鎖に言及した警報・報道。最優先。"
     },
     {
       "kind": "advisory",
@@ -480,21 +480,6 @@
     {
       "kind": "statement",
       "source": "報道",
-      "title": "Trump Weighs New Military Strikes Against Iran Amid Rising Strait of Hormuz Tensions - The Diplomatic Insight",
-      "title_ja": "Trump Weighs New Military Strikes Against Iran Amid Rising Strait of Hormuz Tensions - The Diplomatic Insight",
-      "summarized": false,
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQQnB4RWVhZG5qcjg5dmcxMl9Md3V5OFZrbGJCUThFZ0VCYlVPb1dxeWs2NnlfUlp5ZTZfaUFVVzhwOC1RZXhlOGNfUkdQRmM3cGM5R1IwSEFQMldUeVJCbTlDNGtTSmlFRGFWU0ZWVTBZcmkyS3lIN2gzcmlZa2NJeVpqR0RlLTVMSGhHeExSbUM1QlJi?oc=5",
-      "published": "2026-12-31T06:53:46+00:00",
-      "is_incident": true,
-      "is_closure": false,
-      "side": "usa",
-      "primary": false,
-      "sev": "A",
-      "sev_why": "船舶への実害。通航への影響が生じ得る。"
-    },
-    {
-      "kind": "statement",
-      "source": "報道",
       "title": "Trump weighs ‘fresh strikes’ on Iran sparking fear of Hormuz crisis escalation: Report - The Indian Express",
       "title_ja": "Trump weighs ‘fresh strikes’ on Iran sparking fear of Hormuz crisis escalation: Report - The Indian Express",
       "summarized": false,
@@ -518,6 +503,21 @@
       "is_incident": true,
       "is_closure": false,
       "side": "usa",
+      "primary": false,
+      "sev": "A",
+      "sev_why": "船舶への実害。通航への影響が生じ得る。"
+    },
+    {
+      "kind": "statement",
+      "source": "報道",
+      "title": "IRGC claims oil tanker attacks either side of Hormuz - Quantum Commodity Intelligence",
+      "title_ja": "IRGC claims oil tanker attacks either side of Hormuz - Quantum Commodity Intelligence",
+      "summarized": false,
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPcFlDSmlZZVhPaWNTbWpucUZGRTVmVmJabVIwSTV1UVk5TFZvQUp4RTJWMU4tb1NaVmFvcW1OLS1FRnlGM2ZmUFdQWnR0NlRGVGxncnJlRWc0NUhZN0xsMVFEdGxpVzRzWElPMk92MC1wRW5WbkJRUmpNTXFnaUpXZVFjZ2x0V0pNUnZSMV9mNElrY2lUS2wxdkRUWQ?oc=5",
+      "published": "2026-12-30T17:27:04+00:00",
+      "is_incident": true,
+      "is_closure": false,
+      "side": "iran",
       "primary": false,
       "sev": "A",
       "sev_why": "船舶への実害。通航への影響が生じ得る。"
@@ -549,6 +549,19 @@
       "is_closure": false,
       "sev": "B",
       "sev_why": "警報・報道。"
+    },
+    {
+      "kind": "advisory",
+      "source": "報道",
+      "title": "5 oil tankers catch fire in Strait of Hormuz: Iranian media - Anadolu Ajansı",
+      "title_ja": "5 oil tankers catch fire in Strait of Hormuz: Iranian media - Anadolu Ajansı",
+      "summarized": false,
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQLVdPVnNNNE5NRjZtOGViSUU3cjdFZFBlSXU2MElqcXoxUWtaMkdJWThFWURaTkZmejZrTDlSYmp4a2o0dVVvMEN5QkV1ZjU5MGhkdmJDUzlFTHBGVjl5N0V4cTlxemRsa1FFa3FjSkU3TFhQMzYwX29vbE1VNFlvZUx5QXYtSGFXM3BXUnVpSzFULUpCLXFORUhxVVlHU3dqYmlmQkJn?oc=5",
+      "published": "2026-12-30T11:58:13+00:00",
+      "is_incident": true,
+      "is_closure": false,
+      "sev": "A",
+      "sev_why": "船舶への実害。通航への影響が生じ得る。"
     },
     {
       "kind": "statement",
@@ -605,23 +618,8 @@
       "is_closure": false,
       "sev": "B",
       "sev_why": "警報・報道。"
-    },
-    {
-      "kind": "statement",
-      "source": "報道",
-      "title": "Iran Says Two More Oil Tankers Explode Near the Strait of Hormuz - Crude Oil Prices Today | OilPrice.com",
-      "title_ja": "Iran Says Two More Oil Tankers Explode Near the Strait of Hormuz - Crude Oil Prices Today | OilPrice.com",
-      "summarized": false,
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPaGFuUVprN3RTbEhfYlBSTmRERXNyQnZ3TzFEZWhRUHQwUmlONW92RmowVDVVV0dXQzdQVmt0OC1CM2IxTkRUNmR2cjdqX3pTTldXa3d1REpxYW5LZjZUeEZwX3hhdW44TXVvd000aVk5b0M1UGV5TDBFenZ0M2x1UkwzdjVvXy01M0NaeHI5eC1ZTGdYLVZZci1UZWo3UXUwcnVzSXJaMlJMQ1oydGRfWEJENU9US3ZBS0FVTNIBwgFBVV95cUxQRC1yWHpCX3JjbXBDc2hHTEJodVlTdkE3UV9yLVlEa3lTdnBxRm9WdFVqWVdDeWNSamZMbGtEM2U0T1NIRFVXclRDOVY3NzdXdHBKVmJOd1p1S2tmNnIwUUhkTUw5WDRrSENXQWJZODRpcFY1Z1FScUZsbm5JRVltNy1xdzZaVlFrOVlnd0R1WGZUNEYwelp2R056Z1RETWFEbzdjTEZTN2E1N2JodDU0a3BqX29mZVB1MXBFems4cGRNQQ?oc=5",
-      "published": "2026-12-30T09:30:00+00:00",
-      "is_incident": false,
-      "is_closure": false,
-      "side": "iran",
-      "primary": false,
-      "sev": "C",
-      "sev_why": "参考情報。"
     }
   ],
-  "updated": "2027-01-02T10:04:06+00:00",
+  "updated": "2027-01-02T17:01:06+00:00",
   "rules_url": "https://github.com/satamainuser/hormuz/blob/main/collect.py"
 }
